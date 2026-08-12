@@ -1,0 +1,195 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+[8mha:////4LPFwam+F8HSicfoEKarPbMYmG3qlRJQ3wf6MBYE5txmAAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4FXFHCVeByRI+J1v/ZWxZqrnTAcmAqJK4Z0CeQlKESJCAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4L+atXfZ2QE1uczuTb7jT6KTrZcTDaIQ1NaiCu7zEUF0AAAAoR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZR/eT83ILSktQifY2k0sycEt3MPE19AHHxbH3KAAAA[0mJenkins in /var/lib/jenkins/workspace/Python-Project@2
+[8mha:////4KMhbHDq/TKNRQN9ep0vA4O1OaXR8Cg08UdSH37v4869AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4HZ/UlLVGpl1JYlWwDm2/Wx3EoY1VxbWJt17OO2wZjfOAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gQkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jc09154wAAAAA==[0m[Pipeline] stage
+[8mha:////4AP2Xljx4Ms0TvNdhtaygw1D8lqhx/8x+xbvwmeolxRaAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0ggUxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jek7ggRwAAAAA==[0m[Pipeline] { (Git Checkout)
+[8mha:////4HSbaTNQ5xaNz9+Q9byErARfkchJnc4ZLqPXCMSBVyFQAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaWGsbAmNJ0AWEZb8zwLrbuWJvJp3kLiJlZNMMm+a93rDOic4UbLcG+wdZu14DKOti0+U+lugiXu6ck2YKRguzSSpM+cFJRUDS1gDKwEbgzpQdmgLbIVXD9UGhba9lFS/o4DGdQM8gYlqLiqVL8wJdvexy4Q/z18BzLEA29ce4gfg7KmOvAAAAA==[0m[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+ > /usr/bin/git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/Python-Project@2/.git # timeout=10
+Fetching changes from the remote Git repository
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/Python-for-sonarqube.git # timeout=10
+Fetching upstream changes from https://github.com/ranikote/Python-for-sonarqube.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/Python-for-sonarqube.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision c9217be59f07ae80c0db23e25205987f3e5ea5a0 (refs/remotes/origin/main)
+ > /usr/bin/git config core.sparsecheckout # timeout=10
+ > /usr/bin/git checkout -f c9217be59f07ae80c0db23e25205987f3e5ea5a0 # timeout=10
+ > /usr/bin/git branch -a -v --no-abbrev # timeout=10
+ > /usr/bin/git branch -D main # timeout=10
+ > /usr/bin/git checkout -b main c9217be59f07ae80c0db23e25205987f3e5ea5a0 # timeout=10
+Commit message: "Update requirements.txt"
+ > /usr/bin/git rev-list --no-walk c9217be59f07ae80c0db23e25205987f3e5ea5a0 # timeout=10
+[8mha:////4OPnWrBNBcOTsN0+EKNq9Luqd5y0l2MF3SrLoEE/9QO6AAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbGRNjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9Dg2gqvAAAAA==[0m[Pipeline] }
+[8mha:////4J40AWhYHvJzit/go9LQUYj89gikISUmcSH50xWfc4MDAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQRbWRhjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9J+wGOvAAAAA==[0m[Pipeline] // stage
+[8mha:////4EotcoABkbbc/ghiYfY/mFcJZ6Uj8IVfpbUCtkewQDS5AAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQDEh2iorXc8AITG+PEugv2haTiRXyNPxCIRMVWOyut5vmCMic4UPKycdgGzHWQXez91ORAqb1EGmRDZ1kTZopOajdosu44oyZ2MEcUsFCwdFhHygE9w0o15m6qaNBXJ07TtldQBHuDBwg1mdkk/sKYYH3tbSb8ef4KYOwYxI6h2G4+x/INtuQqUcEAAAA=[0m[Pipeline] stage
+[8mha:////4LfnJCPd04oYcZAqUGq8/fyn6HyYLqcrevop6oun5LnRAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycoiUzoiJNerCCUITQtLo/zZJSSdOxNW4Ay2VmPBg2Zas93pDGQOcKBjuNHYWY2t570czJ54pdDdPmTu68pYwkte80bkhpc9rbShpWFUw2AjYamw9RYsmwU44+ZCVl2iqSwrzdhTArBrgCYWYyUmG9C1TgP19VJHwx/kLgKlPwOrDYvXyLD8BobDcwgAAAA==[0m[Pipeline] { (Check Files)
+[8mha:////4EdxdYdBH8KtBuILUyuvQtLsR52P0TYiB1ZLbrubNTejAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaeggysXWsbBkaT4AJIoT5nwCRVJ7Iq3kH0cxYucXOvm3e8wXrGOBIQTOrcDAYO8O8m3RZLFMYro4ys3RhHWEkp5hQWVCvTgsKSgqWVDWsOGwUdo6iQZ1gy628y8ZJ1M05hfIdONSmH+EBFS/mJEP6whxgd5v6SPjz/BXA7BPUbfupvX8DpQJrNb4AAAA=[0m[Pipeline] sh
++ pwd
+/var/lib/jenkins/workspace/Python-Project@2
++ echo Files in workspace:
+Files in workspace:
++ ls -la
+total 108
+drwxr-xr-x  8 jenkins jenkins  4096 Aug  8 16:11 .
+drwxr-xr-x 40 jenkins jenkins  4096 Aug  8 16:06 ..
+-rw-r--r--  1 jenkins jenkins 53248 Aug  8 16:08 .coverage
+drwxr-xr-x  7 jenkins jenkins  4096 Aug  8 16:12 .git
+drwxr-xr-x  3 jenkins jenkins  4096 Aug  8 16:08 .pytest_cache
+-rw-r--r--  1 jenkins jenkins  1523 Aug  8 16:06 Jenkinsfile
+-rw-r--r--  1 jenkins jenkins  3134 Aug  8 16:06 README.md
+drwxr-xr-x  2 jenkins jenkins  4096 Aug  8 16:06 __pycache__
+drwxr-xr-x  5 jenkins jenkins  4096 Aug  8 16:06 app
+-rw-r--r--  1 jenkins jenkins   190 Aug  8 16:06 config.py
+-rw-r--r--  1 jenkins jenkins  3051 Aug  8 16:08 coverage.xml
+-rw-r--r--  1 jenkins jenkins   302 Aug  8 16:06 requirements.txt
+-rw-r--r--  1 jenkins jenkins   115 Aug  8 16:06 run.py
+drwxr-xr-x  3 jenkins jenkins  4096 Aug  8 16:06 tests
+drwxr-xr-x  5 jenkins jenkins  4096 Aug  8 16:11 venv
++ echo Searching for requirements.txt:
+Searching for requirements.txt:
++ find . -name requirements.txt -type f
+./requirements.txt
+[8mha:////4Au4U/7Q3Pl+NpGz6X+sZcuRMaMwH6dTifrMu2HGZLCkAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaeggyGUvHypah8QSYIEKY/wkQSeWJvJp3EM2MlVvs7NvmPV+wjgGOFDSzCgeDsTPMu0mXxTKF4eooM0sX1hFGcooJlQX16rSgoKRgSVXDisNGYecoGtQJttzKu2ycRN2cUyjfgUNt+hEeUPFiTjKkL8wBdrepj4Q/z18BzN4nqNv9p9o3geV5574AAAA=[0m[Pipeline] }
+[8mha:////4Dhjvk9tUtbgICR7qwIgTFfOOdjKHiyhAMUS/VgLNu1UAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICEh2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7Bq/le42+AAAA[0m[Pipeline] // stage
+[8mha:////4Pc7ggkBl5PZ92ESVvfgNwAegHK143Tn9tazINqsCCQ1AAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQjJKgQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHILYMxWb3OZZvBXXnAcEAAAA=[0m[Pipeline] stage
+[8mha:////4I7l9XfaT/0GsCiNPXXsEowADE9cooU+E1AyZdH78XBlAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUDLAgpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD/s94rDCAAAA[0m[Pipeline] { (Install Dependencies)
+[8mha:////4Kt0fXWu39MDZMnsYltt458bOPIUHpZnYxAg83YAAhDjAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiGigQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN27Iu42+AAAA[0m[Pipeline] sh
++ rm -rf venv
++ python3 -m venv venv
++ chmod -R 755 venv
++ venv/bin/pip install --upgrade pip
+Requirement already satisfied: pip in ./venv/lib/python3.14/site-packages (25.1.1)
+Collecting pip
+  Using cached pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
+Using cached pip-26.2.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.1.1
+    Uninstalling pip-25.1.1:
+      Successfully uninstalled pip-25.1.1
+Successfully installed pip-26.2.1
++ echo Installing requirements...
+Installing requirements...
++ venv/bin/pip install -r requirements.txt
+Collecting blinker==1.8.2 (from -r requirements.txt (line 1))
+  Using cached blinker-1.8.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting click==8.1.7 (from -r requirements.txt (line 2))
+  Using cached click-8.1.7-py3-none-any.whl.metadata (3.0 kB)
+Collecting Flask==3.0.3 (from -r requirements.txt (line 3))
+  Using cached flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 4))
+  Using cached flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+Collecting greenlet>=3.2 (from -r requirements.txt (line 5))
+  Using cached greenlet-3.5.4-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting psycopg2-binary>=2.9.12 (from -r requirements.txt (line 6))
+  Using cached psycopg2_binary-2.9.12-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting itsdangerous==2.2.0 (from -r requirements.txt (line 7))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting Jinja2==3.1.4 (from -r requirements.txt (line 8))
+  Using cached jinja2-3.1.4-py3-none-any.whl.metadata (2.6 kB)
+Collecting MarkupSafe==2.1.5 (from -r requirements.txt (line 9))
+  Using cached markupsafe-2.1.5-cp314-cp314-linux_x86_64.whl
+Collecting SQLAlchemy==2.0.32 (from -r requirements.txt (line 10))
+  Using cached SQLAlchemy-2.0.32-py3-none-any.whl.metadata (9.6 kB)
+Collecting typing_extensions==4.12.2 (from -r requirements.txt (line 11))
+  Using cached typing_extensions-4.12.2-py3-none-any.whl.metadata (3.0 kB)
+Collecting Werkzeug==3.0.3 (from -r requirements.txt (line 12))
+  Using cached werkzeug-3.0.3-py3-none-any.whl.metadata (3.7 kB)
+Collecting pytest==7.4.2 (from -r requirements.txt (line 14))
+  Using cached pytest-7.4.2-py3-none-any.whl.metadata (7.9 kB)
+Collecting pytest-cov==4.1.0 (from -r requirements.txt (line 15))
+  Using cached pytest_cov-4.1.0-py3-none-any.whl.metadata (26 kB)
+Collecting coverage==7.3.1 (from -r requirements.txt (line 16))
+  Using cached coverage-7.3.1-py3-none-any.whl
+Collecting iniconfig (from pytest==7.4.2->-r requirements.txt (line 14))
+  Using cached iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting packaging (from pytest==7.4.2->-r requirements.txt (line 14))
+  Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2.0,>=0.12 (from pytest==7.4.2->-r requirements.txt (line 14))
+  Using cached pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Using cached blinker-1.8.2-py3-none-any.whl (9.5 kB)
+Using cached click-8.1.7-py3-none-any.whl (97 kB)
+Using cached flask-3.0.3-py3-none-any.whl (101 kB)
+Using cached flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.4-py3-none-any.whl (133 kB)
+Using cached SQLAlchemy-2.0.32-py3-none-any.whl (1.9 MB)
+Using cached typing_extensions-4.12.2-py3-none-any.whl (37 kB)
+Using cached werkzeug-3.0.3-py3-none-any.whl (227 kB)
+Using cached pytest-7.4.2-py3-none-any.whl (324 kB)
+Using cached pytest_cov-4.1.0-py3-none-any.whl (21 kB)
+Using cached pluggy-1.6.0-py3-none-any.whl (20 kB)
+Using cached greenlet-3.5.4-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (670 kB)
+Using cached psycopg2_binary-2.9.12-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+Using cached iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Using cached packaging-26.3-py3-none-any.whl (129 kB)
+Installing collected packages: typing_extensions, psycopg2-binary, pluggy, packaging, MarkupSafe, itsdangerous, iniconfig, greenlet, coverage, click, blinker, Werkzeug, SQLAlchemy, pytest, Jinja2, pytest-cov, Flask, Flask-SQLAlchemy
+
+Successfully installed Flask-3.0.3 Flask-SQLAlchemy-3.1.1 Jinja2-3.1.4 MarkupSafe-2.1.5 SQLAlchemy-2.0.32 Werkzeug-3.0.3 blinker-1.8.2 click-8.1.7 coverage-7.3.1 greenlet-3.5.4 iniconfig-2.3.0 itsdangerous-2.2.0 packaging-26.3 pluggy-1.6.0 psycopg2-binary-2.9.12 pytest-7.4.2 pytest-cov-4.1.0 typing_extensions-4.12.2
+[8mha:////4PIEnnSNXgXTSx4q1lHeCKjoIu4ZJjU7myEHdaE//agjAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiGoSEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQHhgNoTvgAAAA==[0m[Pipeline] }
+[8mha:////4JXgdvdz+995uE2oU59T1EEc2ig6iuEOkPB92pXN00e6AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCgqEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQH+Ao9BvgAAAA==[0m[Pipeline] // stage
+[8mha:////4HLcbR5vD4ZmdWa38xXsXaq3KIdrSUEq/PIwFU2ME/GoAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYSDEB2iorXc8AITG+PEugv2haTiRXyNPxCIRMVWOyut5vmCMic4UPKycdgGzHWQXez91ORAqb1EGmRDZ1kTZopOajdosu44oyZ2MEcUsFCwdFhHygE9w0o15m6qaNBXJ07TtldQBHuDBwg1mdkk/sKYYH3tbSb8ef4KYOwYxI6h2G4+x/INK/7CYMEAAAA=[0m[Pipeline] stage
+[8mha:////4EpYibdQhwvsWnsxd8DXtYCei0W3wHEW0xp10qqtRd1kAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUWBFT1ygLJwhNCGmj/8tPSjtxIq7GHWipxIQHy7ZkvdcbishwInaisdh6jLUXXejdlMRA3F4DDaKhi6gJIwUrlB0UGVstVVGysCjLYSVhbbEOFD26BBvZ6Icug0ZXnhNP21FC7s0dnpDJiZw0p28ZGba33kTCH+cvAMYuQX7Yzbafn8UHbGnGmsIAAAA=[0m[Pipeline] { (Test)
+[8mha:////4P8kFFxiwHlti7A+cPt2ddzE2qD3rN0hZiOK4+ZsSA30AAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIi0iIqWisNLzCJMXasO8d2cCpexNf4A4FIVGyx2tlmni9YxwBHDhqtot5QbA16N+p5YebQXx1ntHzBlimyU9io3HCnTgs2nBQsKUpYCdgoah1HQzrBVlh5l5WTpKtzCvN3EFCaboAHFGI2JxnSF6YAu9vYRaaf568AJp+grPefqv0bH7uiub4AAAA=[0m[Pipeline] sh
++ bash -c 
+            source venv/bin/activate
+            pytest --cov=app --cov-report=xml
+            pytest --cov=app --cov-report=term-missing --disable-warnings
+            
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-7.4.2, pluggy-1.6.0
+rootdir: /var/lib/jenkins/workspace/Python-Project@2
+plugins: cov-4.1.0
+collected 4 items
+
+tests/test_app.py ....                                                   [100%]
+
+---------- coverage: platform linux, python 3.14.4-final-0 -----------
+Coverage XML written to file coverage.xml
+
+
+============================== 4 passed in 0.87s ===============================
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-7.4.2, pluggy-1.6.0
+rootdir: /var/lib/jenkins/workspace/Python-Project@2
+plugins: cov-4.1.0
+collected 4 items
+
+tests/test_app.py ....                                                   [100%]
+
+---------- coverage: platform linux, python 3.14.4-final-0 -----------
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+app/__init__.py      12      9    25%   5-17
+app/models.py         8      0   100%
+app/routes.py        37     37     0%   1-43
+-----------------------------------------------
+TOTAL                57     46    19%
+
+
+============================== 4 passed in 0.92s ===============================
+[8mha:////4DpzXMug7oLN5NjyvHOqe3a75jX/ZNVa6Q7oER79a1HsAAAAox+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIioERUaS03vMDExjix7oztkFS8iK/xBwKRqNhitbPNPF+wTBGOHC22hjpHqXEYfG+nhQPH7uJ5wJbP2DAl9galGSRrU88oORuYU5SwELAy1HhOjmyGtWjVXVVeka1OOU7fQUDp9A0eUIjJnFXMXxgjbK69Tkw/z18BjCFkKHf7T23f36y8/b4AAAA=[0m[Pipeline] }
+[8mha:////4OXCAefO21ebrkuAv8UT5Q/yNxCyTEx7al6Iz6aJoqw3AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKCEB2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7BvGsvpe+AAAA[0m[Pipeline] // stage
+[8mha:////4PrObPQsFirGicO168dVkBLpYFBOEUQO5nMOJ5NfNB1+AAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQjIagQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHILYMxWb3OZZvmG8PMMEAAAA=[0m[Pipeline] stage
+[8mha:////4HjLGBSe+OGaAVbEiASBFfjDWFSxJtiMdw6f68nw56m2AAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUQoIFMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfACW9ZT2wgAAAA==[0m[Pipeline] { (Sonar)
+[8mha:////4IgOqRWsNjwngSzghNpfeyB2XY8KGWqghpLPJaT47QNgAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUYoABMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfAAyQCqkwgAAAA==[0m[Pipeline] withSonarQubeEnv
+Injecting SonarQube environment variables using the configuration: sonarqube
+[8mha:////4I9iO2NULt+GJcLbvOT2l30CePmZDmhs8GLwhbJaqIWaAAAAqB+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUYgEJMXWNsnCC0ISQNvq//KS0EyfiatyBlkpMeLBsS9Z7vaGIDCdiJxqLrcdYe9GF3k1JDMTtNdAgGrqImjBSsELZQZGx1VIVJQuLshxWEtYW60DRo0uwkY1+6DJodOU58bQdJeTe3OEJmZzISXP6lpFhe+tNJPxx/gJg7BLku/1sh/lZfAAnLfKUwgAAAA==[0m[Pipeline] {
+[8mha:////4E9F6IY1S88qELuhKWrmgE5RVBpTS0iZEdu+UFubEX69AAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiUYEQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHNwcnzs++AAAA[0m[Pipeline] sh
++ /bin/sonar-scanner -Dsonar.projectKey=Python-project -Dsonar.projectName=Python-project -Dsonar.exclusions=venv/** -Dsonar.sources=. -Dsonar.python.coverage.reportPaths=coverage.xml
+/var/lib/jenkins/workspace/Python-Project@2@tmp/durable-74438685/script.sh.copy: 2: /bin/sonar-scanner: not found
+[8mha:////4GrHWLAsPDeK39ZjARfPIxi58kLOLDr94N0X/tKNvuANAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOKCoEFCqWgtN7zAJMY4se6C7eBUvIiv8QcsIlGxxWpnm3m9YRk81OwNdpp6S6GxOLjR5IWJfX91nLDjCzZMgZ1GqZPkVp9mlBw1zClKWAhYaWocB0smwlp06qEqp8hU5+jzdxRQ2vYOTyhENkfl4xcmD5vb2Aamn+evAKZhiFDut7l2hw9hbYOkvgAAAA==[0m[Pipeline] }
+WARN: Unable to locate 'report-task.txt' in the workspace. Did the SonarScanner succeed?
+[8mha:////4IhRTAeOiamAyG/iRV/R1bIyNmEFffX4JLdWhIzedd5CAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIioKBAqWgtN7zAJMY4se6C7eBUvIiv8QcsIlGxxWpnm3m9YRk81OwNdpp6S6GxOLjR5IWJfX91nLDjCzZMgZ1GqZPkVp9mlBw1zClKWAhYaWocB0smwlp06qEqp8hU5+jzdxRQ2vYOTyhENkfl4xcmD5vb2Aamn+evAKZhiFDut7l2hw9Vo2D/vgAAAA==[0m[Pipeline] // withSonarQubeEnv
+[8mha:////4N8P6lshzxJPUPxXuZueKrNMON2/wGkyDnDmHD/2r/NSAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiBYkGUaW10vACExvjxLoztkNS8SK+xh+wiETFFqudbeb1hnUMcOJgsNc0WIqdRe9GkxdOHIar4wl7vmDHFNlpbPXUstLNgi0nDUuKElYCNpo6x9GSSbAVvXzIykky1TmF/B0FlFbd4QmFyOYkQ/rCHGB3G1Vk+nn+CmD2PkG5r3PVhw9t4fMOvgAAAA==[0m[Pipeline] }
+[8mha:////4Hjwcqhs0NQjzrmGEHkfIKfItHBG6Bn2Yhf5su44+Yi1AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPMKRiKgQVVorDS8w8WGcWHfGdkgqXsTX+AMWkajYYrWzzbzesI4BThyM6JEGS7GzwrvR5CUmDsPV8SR6voiOKbJD0eLUssZmwZYTwpKihJWEDVLnOFoyCbayVw9VOUWmOqeQv6OE0uo7PKGQ2ZxUSF+YA+xuo45MP89fAczeJyjrOtf+8AFyY6ZcvgAAAA==[0m[Pipeline] // stage
+[8mha:////4BNLNWXMWMpMbzE2aF9im1AUq5XBoJnQDkYpuepPA7IgAAAAoh+LCAAAAAAAAP9tjTESgjAQRT84FraWHiIU0jlWthkaTxAhxkBmF5NFqDyRV/MOMjJj5a/+e817vbFOEUeOTrWWOk+p9qoPg5ufGjl218CjavmiaqbEwarKjhU39rRgxWKxLMux0thYqgMnT06w1a15mCIYcsVZ4uwOGrlv7ngi03NZTJQvTBG729Akpl/nbwBT3wvyfSnIyg9OLA1qvQAAAA==[0m[Pipeline] }
+[8mha:////4PeMVlFHu23h+8fq8HpK+JIwlNJmr24fMgqoXuRixG5NAAAAox+LCAAAAAAAAP9tjTESgjAQRT84FraWHiIUjJVjZZuh8QQRYgxkdjFZhMoTeTXvICMzVv7qv9e81xvrFHHk6FRrqfOUaq/6MLj5qZFjdw08qpYvqmZKHKyq7FhxY08LViwWy7IcK42NpTpw8uQEW92ahymCIVecJc7uoJH75o4nMj2XxUT5whSxuw1NYvp1/gYw9b0gL/eCrPwAXZAJyb0AAAA=[0m[Pipeline] // node
+[8mha:////4JK7qITdnnw9I5m5lpYxc7TjJGw9ZC6gzQ9A+yqxraRNAAAApB+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMKRQKJBVLRWGl5gEmOcWHfBvpBUvIiv8QciIlGx1c4083pjmSKOHJ1qLLWeUuVVF3o3PTVwbK+BB9XwRVVMiYNVpR1Kru1pxpLFYl6WY6GxslQFTp6cYK0b8zBFMOSKs8TJHTRyX9/xRKanspgoXxgjNre+Tky/zt8Axq4T5Lu9INt+ABvarvm9AAAA[0m[Pipeline] End of Pipeline
+ERROR: script returned exit code 127
+Finished: FAILURE

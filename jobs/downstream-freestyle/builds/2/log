@@ -1,0 +1,9 @@
+Started by upstream project "[8mha:////4Iq9SPWLvLs7uCeLiPmIATcuQIPRo9jzZJCtCIJQheb3AAAApB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyhEgYJ/az8JP3SguKSotTEXN20otTU4pLKnFR9AMF2s3TNAAAA[0mupstream-freestyle" build number [8mha:////4CSlU799hAgfxIgsiPa0b2lJmHd3Vm9DN17kcpl3NLgLAAAApB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLQIwSBkn9rPwk/dKC4pKi1MRc3bSi1NTiksqcVH0jAKO/HzLOAAAA[0m2
+originally caused by:
+ Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Running as SYSTEM
+Building remotely on [8mha:////4P/lz/pjl5TcW8g+YG0/6SoAEqUYfm6tgKHqEGagA5YEAAAAox+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyeEgZx/eT83ILSktQi/Zz85MQc3cT01LwSI30AOwn2B8wAAAA=[0mlocal-agent2 in workspace /home/bhagya/prac/agent/workspace/downstream-freestyle
+[downstream-freestyle] $ /bin/sh -xe /tmp/jenkins387297657582364591.sh
++ echo Working on jenkins
+Working on jenkins
+Finished: SUCCESS

@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Failure","children":[],"state":"success","type":"STAGE","title":"Failure","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":55,"startTimeMillis":1781943745421,"agent":"built-in","url":"/job/CD-failure/1/stages/?selected-node=6"}],"complete":true}

@@ -1,0 +1,20 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Running as SYSTEM
+Building remotely on [8mha:////4P/lz/pjl5TcW8g+YG0/6SoAEqUYfm6tgKHqEGagA5YEAAAAox+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyeEgZx/eT83ILSktQi/Zz85MQc3cT01LwSI30AOwn2B8wAAAA=[0mlocal-agent2 in workspace /home/bhagya/prac/agent/workspace/fresstyle-2
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/ranikote/Boardgame.git
+ > /usr/bin/git init /home/bhagya/prac/agent/workspace/fresstyle-2 # timeout=10
+Fetching upstream changes from https://github.com/ranikote/Boardgame.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/Boardgame.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/Boardgame.git # timeout=10
+ > /usr/bin/git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > /usr/bin/git rev-parse refs/remotes/origin/master^{commit} # timeout=10
+ > /usr/bin/git rev-parse origin/master^{commit} # timeout=10
+ERROR: Couldn't find any revision to build. Verify the repository and branch configuration for this job.
+Finished: FAILURE

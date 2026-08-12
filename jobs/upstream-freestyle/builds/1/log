@@ -1,0 +1,8 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Running as SYSTEM
+Building on the built-in node in workspace /var/lib/jenkins/workspace/upstream-freestyle
+[upstream-freestyle] $ /bin/sh -xe /tmp/jenkins12781061336411274610.sh
++ echo Working on upstream-freestyle
+Working on upstream-freestyle
+Triggering a new build of [8mha:////4IvVc5X8xidQ1r0/YOtbFJE0moUnlyULdd7RLQvB8uHKAAAAph+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyREgYp/az8JP2U/PK84pKi1MRc3bSi1NTiksqcVH0ARmHJhc8AAAA=[0mdownstream-freestyle
+Finished: SUCCESS

@@ -1,0 +1,35 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Running as SYSTEM
+Building remotely on [8mha:////4P/lz/pjl5TcW8g+YG0/6SoAEqUYfm6tgKHqEGagA5YEAAAAox+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyeEgZx/eT83ILSktQi/Zz85MQc3cT01LwSI30AOwn2B8wAAAA=[0mlocal-agent2 in workspace /home/bhagya/prac/agent/workspace/fresstyle-2
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+ > /usr/bin/git rev-parse --resolve-git-dir /home/bhagya/prac/agent/workspace/fresstyle-2/.git # timeout=10
+Fetching changes from the remote Git repository
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/Boardgame.git # timeout=10
+Fetching upstream changes from https://github.com/ranikote/Boardgame.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/Boardgame.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git rev-parse origin/main^{commit} # timeout=10
+Checking out Revision 51814d76552501871a82cdd792129994a8f5a905 (origin/main)
+ > /usr/bin/git config core.sparsecheckout # timeout=10
+ > /usr/bin/git checkout -f 51814d76552501871a82cdd792129994a8f5a905 # timeout=10
+Commit message: "Update Jenkinsfile-bhagya"
+ > /usr/bin/git rev-list --no-walk 51814d76552501871a82cdd792129994a8f5a905 # timeout=10
+[fresstyle-2] $ /home/bhagya/prac/agent/tools/hudson.tasks.Maven_MavenInstallation/maven3.6/bin/mvn compile
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< com.javaproject:database_service_project >--------------
+[INFO] Building database_service_project 0.0.7-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-relational-parent/2.2.6/spring-data-relational-parent-2.2.6.pom
+Progress (1): 1.1 kBProgress (1): 2.1 kBProgress (1): 6.2 kBProgress (1): 7.4 kBProgress (1): 8.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-relational-parent/2.2.6/spring-data-relational-parent-2.2.6.pom (8.2 kB at 10.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-parent/2.5.6/spring-data-parent-2.5.6.pom
+Progress (1): 732 BProgress (1): 1.6 kBProgress (1): 3.1 kBProgress (1): 4.3 kBProgress (1): 5.2 kBProgress (1): 6.9 kBProgress (1): 9.8 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 19 kBProgress (1): 22 kBProgress (1): 26 kBProgress (1): 27 kBProgress (1): 31 kBProgress (1): 34 kBProgress (1): 37 kBProgress (1): 38 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-parent/2.5.6/spring-data-parent-2.5.6.pom (38 kB at 253 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-build/2.5.6/spring-data-build-2.5.6.pom
+Progress (1): 959 BProgress (1): 2.1 kBProgress (1): 3.8 kBProgress (1): 6.6 kBProgress (1): 6.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-build/2.5.6/spring-data-build-2.5.6.pom (6.9 kB at 42 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-bom/1.15.3/testcontainers-bom-1.15.3.pom
+Build was aborted
+Aborted by [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Finished: ABORTED

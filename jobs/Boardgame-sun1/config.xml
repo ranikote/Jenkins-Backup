@@ -1,0 +1,64 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@1571.1580.v18e46842c125">
+  <actions>
+    <org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobAction plugin="pipeline-model-definition@2.2291.v2934911987b_6"/>
+    <org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobPropertyTrackerAction plugin="pipeline-model-definition@2.2291.v2934911987b_6">
+      <jobProperties/>
+      <triggers/>
+      <parameters/>
+      <options/>
+    </org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobPropertyTrackerAction>
+  </actions>
+  <description></description>
+  <keepDependencies>false</keepDependencies>
+  <properties/>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition" plugin="workflow-cps@4331.v9d06ed4658ff">
+    <script>pipeline {
+    agent any
+
+    tools {
+        jdk &quot;jdk-17&quot;
+        maven &quot;maven3.9&quot;
+    }
+
+    stages {
+
+        stage(&apos;Git-checkout&apos;) {
+            steps {
+                git branch: &apos;main&apos;,
+                    url: &apos;https://github.com/ranikote/Boardgame.git&apos;
+            }
+        }
+
+        stage(&apos;Mvn-Package&apos;) {
+            steps {
+                sh &apos;&apos;&apos;
+                    java -version
+                    javac -version
+                    mvn -version
+                    mvn clean package
+                &apos;&apos;&apos;
+            }
+        }
+
+        stage(&apos;Docker-Build&apos;) {
+            steps {
+                sh &apos;docker build -t bhagyakote/boardgame:v1 .&apos;
+            }
+        }
+
+        stage(&apos;Docker-Run&apos;) {
+            steps {
+                sh &apos;&apos;&apos;
+                    docker rm -f boardgame1 || true
+                    docker run -d --name boardgame1 -p 8081:8080 bhagyakote/boardgame:v1
+                &apos;&apos;&apos;
+            }
+        }
+    }
+}</script>
+    <sandbox>true</sandbox>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>

@@ -1,0 +1,36 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+[Mon Jun 22 11:24:15 IST 2026] Starting branch indexing...
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git ls-remote --symref -- https://github.com/ranikote/addressbook.git # timeout=10
+ > /usr/bin/git rev-parse --resolve-git-dir /var/lib/jenkins/caches/git-bfbfdcb0e0ae35973b6a45229aa9f0b8/.git # timeout=10
+Setting origin to https://github.com/ranikote/addressbook.git
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/addressbook.git # timeout=10
+Fetching & pruning origin...
+Listing remote references...
+ > /usr/bin/git config --get remote.origin.url # timeout=10
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git ls-remote -h -- https://github.com/ranikote/addressbook.git # timeout=10
+Fetching upstream changes from origin
+ > /usr/bin/git config --get remote.origin.url # timeout=10
+ > /usr/bin/git fetch --no-tags --force --progress --prune -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+Checking branches...
+  Checking branch snyk-fix-ed71fc4d0deaa9a0f18bb6985df41afd
+      ‘Jenkinsfile’ not found
+    Does not meet criteria
+  Checking branch master
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: master (still at 2f2f9b0749c1b11ed2ae287885fe40cada10fc42)
+  Checking branch Branch1
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: Branch1 (still at 2f2f9b0749c1b11ed2ae287885fe40cada10fc42)
+  Checking branch Branch2
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: Branch2 (still at 2f2f9b0749c1b11ed2ae287885fe40cada10fc42)
+Processed 4 branches
+[Mon Jun 22 11:24:17 IST 2026] Finished branch indexing. Indexing took 2.1 sec
+Finished: SUCCESS

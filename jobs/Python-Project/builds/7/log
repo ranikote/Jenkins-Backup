@@ -1,0 +1,635 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+[8mha:////4LPFwam+F8HSicfoEKarPbMYmG3qlRJQ3wf6MBYE5txmAAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4FXFHCVeByRI+J1v/ZWxZqrnTAcmAqJK4Z0CeQlKESJCAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4L+atXfZ2QE1uczuTb7jT6KTrZcTDaIQ1NaiCu7zEUF0AAAAoR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZR/eT83ILSktQifY2k0sycEt3MPE19AHHxbH3KAAAA[0mJenkins in /var/lib/jenkins/workspace/Python-Project
+[8mha:////4KMhbHDq/TKNRQN9ep0vA4O1OaXR8Cg08UdSH37v4869AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4HZ/UlLVGpl1JYlWwDm2/Wx3EoY1VxbWJt17OO2wZjfOAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gQkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jc09154wAAAAA==[0m[Pipeline] stage
+[8mha:////4AP2Xljx4Ms0TvNdhtaygw1D8lqhx/8x+xbvwmeolxRaAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0ggUxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jek7ggRwAAAAA==[0m[Pipeline] { (Git Checkout)
+[8mha:////4HSbaTNQ5xaNz9+Q9byErARfkchJnc4ZLqPXCMSBVyFQAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaWGsbAmNJ0AWEZb8zwLrbuWJvJp3kLiJlZNMMm+a93rDOic4UbLcG+wdZu14DKOti0+U+lugiXu6ck2YKRguzSSpM+cFJRUDS1gDKwEbgzpQdmgLbIVXD9UGhba9lFS/o4DGdQM8gYlqLiqVL8wJdvexy4Q/z18BzLEA29ce4gfg7KmOvAAAAA==[0m[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/ranikote/Python-for-sonarqube.git
+ > /usr/bin/git init /var/lib/jenkins/workspace/Python-Project # timeout=10
+Fetching upstream changes from https://github.com/ranikote/Python-for-sonarqube.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/Python-for-sonarqube.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/Python-for-sonarqube.git # timeout=10
+ > /usr/bin/git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > /usr/bin/git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 1d156eb64a6be4fffe7eeac6b489bf9b1d6f0bb1 (refs/remotes/origin/main)
+ > /usr/bin/git config core.sparsecheckout # timeout=10
+ > /usr/bin/git checkout -f 1d156eb64a6be4fffe7eeac6b489bf9b1d6f0bb1 # timeout=10
+ > /usr/bin/git branch -a -v --no-abbrev # timeout=10
+ > /usr/bin/git checkout -b main 1d156eb64a6be4fffe7eeac6b489bf9b1d6f0bb1 # timeout=10
+Commit message: "Committing the chnages"
+First time build. Skipping changelog.
+[8mha:////4OPnWrBNBcOTsN0+EKNq9Luqd5y0l2MF3SrLoEE/9QO6AAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbGRNjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9Dg2gqvAAAAA==[0m[Pipeline] }
+[8mha:////4J40AWhYHvJzit/go9LQUYj89gikISUmcSH50xWfc4MDAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQRbWRhjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j9J+wGOvAAAAA==[0m[Pipeline] // stage
+[8mha:////4EotcoABkbbc/ghiYfY/mFcJZ6Uj8IVfpbUCtkewQDS5AAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQDEh2iorXc8AITG+PEugv2haTiRXyNPxCIRMVWOyut5vmCMic4UPKycdgGzHWQXez91ORAqb1EGmRDZ1kTZopOajdosu44oyZ2MEcUsFCwdFhHygE9w0o15m6qaNBXJ07TtldQBHuDBwg1mdkk/sKYYH3tbSb8ef4KYOwYxI6h2G4+x/INtuQqUcEAAAA=[0m[Pipeline] stage
+[8mha:////4LfnJCPd04oYcZAqUGq8/fyn6HyYLqcrevop6oun5LnRAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycoiUzoiJNerCCUITQtLo/zZJSSdOxNW4Ay2VmPBg2Zas93pDGQOcKBjuNHYWY2t570czJ54pdDdPmTu68pYwkte80bkhpc9rbShpWFUw2AjYamw9RYsmwU44+ZCVl2iqSwrzdhTArBrgCYWYyUmG9C1TgP19VJHwx/kLgKlPwOrDYvXyLD8BobDcwgAAAA==[0m[Pipeline] { (Check Files)
+[8mha:////4EdxdYdBH8KtBuILUyuvQtLsR52P0TYiB1ZLbrubNTejAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaeggysXWsbBkaT4AJIoT5nwCRVJ7Iq3kH0cxYucXOvm3e8wXrGOBIQTOrcDAYO8O8m3RZLFMYro4ys3RhHWEkp5hQWVCvTgsKSgqWVDWsOGwUdo6iQZ1gy628y8ZJ1M05hfIdONSmH+EBFS/mJEP6whxgd5v6SPjz/BXA7BPUbfupvX8DpQJrNb4AAAA=[0m[Pipeline] sh
++ pwd
+/var/lib/jenkins/workspace/Python-Project
++ echo Files in workspace:
+Files in workspace:
++ ls -la
+total 44
+drwxr-xr-x  6 jenkins jenkins 4096 Aug  8 16:04 .
+drwxr-xr-x 38 jenkins jenkins 4096 Aug  8 16:00 ..
+drwxr-xr-x  7 jenkins jenkins 4096 Aug  8 16:04 .git
+-rw-r--r--  1 jenkins jenkins 1523 Aug  8 16:04 Jenkinsfile
+-rw-r--r--  1 jenkins jenkins 3134 Aug  8 16:04 README.md
+drwxr-xr-x  2 jenkins jenkins 4096 Aug  8 16:04 __pycache__
+drwxr-xr-x  5 jenkins jenkins 4096 Aug  8 16:04 app
+-rw-r--r--  1 jenkins jenkins  190 Aug  8 16:04 config.py
+-rw-r--r--  1 jenkins jenkins  304 Aug  8 16:04 requirements.txt
+-rw-r--r--  1 jenkins jenkins  115 Aug  8 16:04 run.py
+drwxr-xr-x  3 jenkins jenkins 4096 Aug  8 16:04 tests
++ echo Searching for requirements.txt:
+Searching for requirements.txt:
++ find . -name requirements.txt -type f
+./requirements.txt
+[8mha:////4Au4U/7Q3Pl+NpGz6X+sZcuRMaMwH6dTifrMu2HGZLCkAAAAox+LCAAAAAAAAP9tjTESwiAURH/iWNhaeggyGUvHypah8QSYIEKY/wkQSeWJvJp3EM2MlVvs7NvmPV+wjgGOFDSzCgeDsTPMu0mXxTKF4eooM0sX1hFGcooJlQX16rSgoKRgSVXDisNGYecoGtQJttzKu2ycRN2cUyjfgUNt+hEeUPFiTjKkL8wBdrepj4Q/z18BzN4nqNv9p9o3geV5574AAAA=[0m[Pipeline] }
+[8mha:////4Dhjvk9tUtbgICR7qwIgTFfOOdjKHiyhAMUS/VgLNu1UAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICEh2iSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7Bq/le42+AAAA[0m[Pipeline] // stage
+[8mha:////4Pc7ggkBl5PZ92ESVvfgNwAegHK143Tn9tazINqsCCQ1AAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQjJKgQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHILYMxWb3OZZvBXXnAcEAAAA=[0m[Pipeline] stage
+[8mha:////4I7l9XfaT/0GsCiNPXXsEowADE9cooU+E1AyZdH78XBlAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUDLAgpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD/s94rDCAAAA[0m[Pipeline] { (Install Dependencies)
+[8mha:////4Kt0fXWu39MDZMnsYltt458bOPIUHpZnYxAg83YAAhDjAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiGigQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN27Iu42+AAAA[0m[Pipeline] sh
++ rm -rf venv
++ python3 -m venv venv
++ chmod -R 755 venv
++ venv/bin/pip install --upgrade pip
+Requirement already satisfied: pip in ./venv/lib/python3.14/site-packages (25.1.1)
+Collecting pip
+  Using cached pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
+Using cached pip-26.2.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.1.1
+    Uninstalling pip-25.1.1:
+      Successfully uninstalled pip-25.1.1
+Successfully installed pip-26.2.1
++ echo Installing requirements...
+Installing requirements...
++ venv/bin/pip install -r requirements.txt
+Collecting blinker==1.8.2 (from -r requirements.txt (line 1))
+  Downloading blinker-1.8.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting click==8.1.7 (from -r requirements.txt (line 2))
+  Downloading click-8.1.7-py3-none-any.whl.metadata (3.0 kB)
+Collecting Flask==3.0.3 (from -r requirements.txt (line 3))
+  Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 4))
+  Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+Collecting greenlet==3.0.3 (from -r requirements.txt (line 5))
+  Downloading greenlet-3.0.3.tar.gz (182 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting itsdangerous==2.2.0 (from -r requirements.txt (line 6))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting Jinja2==3.1.4 (from -r requirements.txt (line 7))
+  Downloading jinja2-3.1.4-py3-none-any.whl.metadata (2.6 kB)
+Collecting MarkupSafe==2.1.5 (from -r requirements.txt (line 8))
+  Downloading MarkupSafe-2.1.5.tar.gz (19 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting psycopg2-binary==2.9.9 (from -r requirements.txt (line 9))
+  Downloading psycopg2-binary-2.9.9.tar.gz (384 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting SQLAlchemy==2.0.32 (from -r requirements.txt (line 10))
+  Downloading SQLAlchemy-2.0.32-py3-none-any.whl.metadata (9.6 kB)
+Collecting typing_extensions==4.12.2 (from -r requirements.txt (line 11))
+  Downloading typing_extensions-4.12.2-py3-none-any.whl.metadata (3.0 kB)
+Collecting Werkzeug==3.0.3 (from -r requirements.txt (line 12))
+  Downloading werkzeug-3.0.3-py3-none-any.whl.metadata (3.7 kB)
+Collecting pytest==7.4.2 (from -r requirements.txt (line 15))
+  Downloading pytest-7.4.2-py3-none-any.whl.metadata (7.9 kB)
+Collecting pytest-cov==4.1.0 (from -r requirements.txt (line 16))
+  Downloading pytest_cov-4.1.0-py3-none-any.whl.metadata (26 kB)
+Collecting coverage==7.3.1 (from -r requirements.txt (line 17))
+  Downloading coverage-7.3.1.tar.gz (764 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 764.8/764.8 kB 15.4 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting iniconfig (from pytest==7.4.2->-r requirements.txt (line 15))
+  Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting packaging (from pytest==7.4.2->-r requirements.txt (line 15))
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2.0,>=0.12 (from pytest==7.4.2->-r requirements.txt (line 15))
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Downloading blinker-1.8.2-py3-none-any.whl (9.5 kB)
+Downloading click-8.1.7-py3-none-any.whl (97 kB)
+Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading jinja2-3.1.4-py3-none-any.whl (133 kB)
+Downloading SQLAlchemy-2.0.32-py3-none-any.whl (1.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 34.7 MB/s  0:00:00
+Downloading typing_extensions-4.12.2-py3-none-any.whl (37 kB)
+Downloading werkzeug-3.0.3-py3-none-any.whl (227 kB)
+Downloading pytest-7.4.2-py3-none-any.whl (324 kB)
+Downloading pytest_cov-4.1.0-py3-none-any.whl (21 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Building wheels for collected packages: greenlet, MarkupSafe, psycopg2-binary, coverage
+  Building wheel for greenlet (pyproject.toml): started
+  Building wheel for greenlet (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for greenlet (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [296 lines of output]
+      /tmp/pip-build-env-___zlpns/overlay/lib/python3.14/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+      
+              ********************************************************************************
+              Please consider removing the following classifiers in favor of a SPDX license expression:
+      
+              License :: OSI Approved :: MIT License
+      
+              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+              ********************************************************************************
+      
+      !!
+        self._finalize_license_expression()
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/__init__.py -> build/lib.linux-x86_64-cpython-314/greenlet
+      creating build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_weakref.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_version.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_tracing.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_throw.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_stack_saved.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_leaks.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_greenlet_trash.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_greenlet.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_generator_nested.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_generator.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_gc.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_extension_interface.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_cpp.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/test_contextvars.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/leakcheck.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_switch_two_greenlets.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_switch_three_greenlets2.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_switch_three_greenlets.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_slp_switch.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_initialstub_already_started.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_cpp_exception.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/fail_clearing_run_switches.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/__init__.py -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      creating build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/__init__.py -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      running egg_info
+      writing src/greenlet.egg-info/PKG-INFO
+      writing dependency_links to src/greenlet.egg-info/dependency_links.txt
+      writing requirements to src/greenlet.egg-info/requires.txt
+      writing top-level names to src/greenlet.egg-info/top_level.txt
+      reading manifest file 'src/greenlet.egg-info/SOURCES.txt'
+      reading manifest template 'MANIFEST.in'
+      warning: no previously-included files found matching 'benchmarks/*.json'
+      no previously-included directories found matching 'docs/_build'
+      warning: no files found matching '*.py' under directory 'appveyor'
+      warning: no previously-included files matching '*.pyc' found anywhere in distribution
+      warning: no previously-included files matching '*.pyd' found anywhere in distribution
+      warning: no previously-included files matching '*.so' found anywhere in distribution
+      warning: no previously-included files matching '.coverage' found anywhere in distribution
+      adding license file 'LICENSE'
+      adding license file 'LICENSE.PSF'
+      adding license file 'AUTHORS'
+      writing manifest file 'src/greenlet.egg-info/SOURCES.txt'
+      copying src/greenlet/TBrokenGreenlet.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TExceptionState.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TGreenlet.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TGreenletGlobals.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TMainGreenlet.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TPythonState.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TStackState.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TThreadStateDestroy.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/TUserGreenlet.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet.cpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet.h -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_allocator.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_compiler_compat.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_cpython_add_pending.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_cpython_compat.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_exceptions.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_greenlet.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_internal.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_refs.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_slp_switch.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_thread_state.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_thread_state_dict_cleanup.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/greenlet_thread_support.hpp -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/slp_platformselect.h -> build/lib.linux-x86_64-cpython-314/greenlet
+      copying src/greenlet/tests/_test_extension.c -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/tests/_test_extension_cpp.cpp -> build/lib.linux-x86_64-cpython-314/greenlet/tests
+      copying src/greenlet/platform/setup_switch_x64_masm.cmd -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_aarch64_gcc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_alpha_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_amd64_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_arm32_gcc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_arm32_ios.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_arm64_masm.asm -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_arm64_masm.obj -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_arm64_msvc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_csky_gcc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_loongarch64_linux.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_m68k_gcc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_mips_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc64_aix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc64_linux.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc_aix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc_linux.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc_macosx.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_ppc_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_riscv_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_s390_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_sparc_sun_gcc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x32_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x64_masm.asm -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x64_masm.obj -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x64_msvc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x86_msvc.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      copying src/greenlet/platform/switch_x86_unix.h -> build/lib.linux-x86_64-cpython-314/greenlet/platform
+      running build_ext
+      building 'greenlet._greenlet' extension
+      creating build/temp.linux-x86_64-cpython-314/src/greenlet
+      x86_64-linux-gnu-g++ -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -c src/greenlet/greenlet.cpp -o build/temp.linux-x86_64-cpython-314/src/greenlet/greenlet.o
+      In file included from src/greenlet/greenlet_greenlet.hpp:26,
+                       from src/greenlet/greenlet_internal.hpp:20,
+                       from src/greenlet/greenlet.cpp:19:
+      /usr/include/python3.14/internal/pycore_frame.h:12:4: error: #error "this header requires Py_BUILD_CORE define"
+         12 | #  error "this header requires Py_BUILD_CORE define"
+            |    ^~~~~
+      In file included from /usr/include/python3.14/internal/pycore_frame.h:15:
+      /usr/include/python3.14/internal/pycore_typedefs.h:5:4: error: #error "this header requires Py_BUILD_CORE define"
+          5 | #  error "this header requires Py_BUILD_CORE define"
+            |    ^~~~~
+      src/greenlet/greenlet_greenlet.hpp:104:9: error: ‘_PyCFrame’ does not name a type; did you mean ‘_frame’?
+        104 |         _PyCFrame* cframe;
+            |         ^~~~~~~~~
+            |         _frame
+      src/greenlet/greenlet_greenlet.hpp:147:29: error: ‘_PyCFrame’ has not been declared; did you mean ‘_frame’?
+        147 |         void set_new_cframe(_PyCFrame& frame) noexcept;
+            |                             ^~~~~~~~~
+            |                             _frame
+      In file included from src/greenlet/greenlet.cpp:31:
+      src/greenlet/TGreenlet.cpp: In member function ‘void greenlet::Greenlet::expose_frames()’:
+      src/greenlet/TGreenlet.cpp:623:29: error: aggregate ‘_PyInterpreterFrame iframe_copy’ has incomplete type and cannot be defined
+        623 |         _PyInterpreterFrame iframe_copy;
+            |                             ^~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:624:65: error: invalid application of ‘sizeof’ to incomplete type ‘_PyInterpreterFrame’
+        624 |         this->stack_state.copy_from_stack(&iframe_copy, iframe, sizeof(*iframe));
+            |                                                                 ^~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:625:14: error: ‘_PyFrame_IsIncomplete’ was not declared in this scope
+        625 |         if (!_PyFrame_IsIncomplete(&iframe_copy)) {
+            |              ^~~~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:651:24: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        651 |             if (!iframe->frame_obj) {
+            |                        ^~
+      In file included from /usr/include/python3.14/pyframe.h:19,
+                       from /usr/include/python3.14/Python.h:105,
+                       from src/greenlet/greenlet.cpp:16:
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:653:37: error: aggregate ‘_PyInterpreterFrame dummy_iframe’ has incomplete type and cannot be defined
+        653 |                 _PyInterpreterFrame dummy_iframe;
+            |                                     ^~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:658:38: error: ‘FRAME_OWNED_BY_GENERATOR’ was not declared in this scope
+        658 |                 dummy_iframe.owner = FRAME_OWNED_BY_GENERATOR;
+            |                                      ^~~~~~~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:683:45: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        683 |                 memcpy(&last_complete_iframe->frame_obj->_f_frame_data[0],
+            |                                             ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:684:45: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        684 |                        &last_complete_iframe->previous, sizeof(void *));
+            |                                             ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:685:37: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        685 |                 last_complete_iframe->previous = iframe;
+            |                                     ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:702:37: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        702 |         memcpy(&last_complete_iframe->frame_obj->_f_frame_data[0],
+            |                                     ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:703:37: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        703 |                &last_complete_iframe->previous, sizeof(void *));
+            |                                     ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TGreenlet.cpp:704:29: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        704 |         last_complete_iframe->previous = nullptr;
+            |                             ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      In file included from src/greenlet/greenlet.cpp:33:
+      src/greenlet/TUserGreenlet.cpp: In member function ‘virtual greenlet::Greenlet::switchstack_result_t greenlet::UserGreenlet::g_initialstub(void*)’:
+      src/greenlet/TUserGreenlet.cpp:280:5: error: ‘_PyCFrame’ was not declared in this scope; did you mean ‘_frame’?
+        280 |     _PyCFrame trace_info;
+            |     ^~~~~~~~~
+            |     _frame
+      src/greenlet/TUserGreenlet.cpp:282:39: error: ‘trace_info’ was not declared in this scope
+        282 |     this->python_state.set_new_cframe(trace_info);
+            |                                       ^~~~~~~~~~
+      In file included from src/greenlet/greenlet.cpp:36:
+      src/greenlet/TPythonState.cpp: In constructor ‘greenlet::PythonState::PythonState()’:
+      src/greenlet/TPythonState.cpp:12:6: error: class ‘greenlet::PythonState’ does not have any field named ‘cframe’
+         12 |     ,cframe(nullptr)
+            |      ^~~~~~
+      src/greenlet/TPythonState.cpp:79:11: error: ‘class greenlet::PythonState’ has no member named ‘cframe’
+         79 |     this->cframe = &PyThreadState_GET()->root_cframe;
+            |           ^~~~~~
+      src/greenlet/TPythonState.cpp:79:42: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘root_cframe’
+         79 |     this->cframe = &PyThreadState_GET()->root_cframe;
+            |                                          ^~~~~~~~~~~
+      src/greenlet/TPythonState.cpp: In member function ‘void greenlet::PythonState::operator<<(const PyThreadState*)’:
+      src/greenlet/TPythonState.cpp:125:11: error: ‘class greenlet::PythonState’ has no member named ‘cframe’
+        125 |     this->cframe = tstate->cframe;
+            |           ^~~~~~
+      src/greenlet/TPythonState.cpp:125:28: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘cframe’
+        125 |     this->cframe = tstate->cframe;
+            |                            ^~~~~~
+      src/greenlet/TPythonState.cpp:133:31: error: ‘C_RECURSION_LIMIT’ was not declared in this scope
+        133 |     this->c_recursion_depth = C_RECURSION_LIMIT - tstate->c_recursion_remaining;
+            |                               ^~~~~~~~~~~~~~~~~
+      src/greenlet/TPythonState.cpp:133:59: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘c_recursion_remaining’; did you mean ‘py_recursion_remaining’?
+        133 |     this->c_recursion_depth = C_RECURSION_LIMIT - tstate->c_recursion_remaining;
+            |                                                           ^~~~~~~~~~~~~~~~~~~~~
+            |                                                           py_recursion_remaining
+      src/greenlet/TPythonState.cpp:137:35: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘cframe’
+        137 |     this->current_frame = tstate->cframe->current_frame;
+            |                                   ^~~~~~
+      src/greenlet/TPythonState.cpp:147:42: error: ‘const PyThreadState’ {aka ‘const struct _ts’} has no member named ‘trash’
+        147 |     this->trash_delete_nesting = tstate->trash.delete_nesting;
+            |                                          ^~~~~
+      src/greenlet/TPythonState.cpp: In member function ‘void greenlet::PythonState::unexpose_frames()’:
+      src/greenlet/TPythonState.cpp:169:51: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        169 |         _PyInterpreterFrame *prev_exposed = iframe->previous;
+            |                                                   ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TPythonState.cpp:171:23: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        171 |         memcpy(&iframe->previous, &iframe->frame_obj->_f_frame_data[0],
+            |                       ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TPythonState.cpp:171:42: error: invalid use of incomplete type ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+        171 |         memcpy(&iframe->previous, &iframe->frame_obj->_f_frame_data[0],
+            |                                          ^~
+      /usr/include/python3.14/cpython/pyframe.h:25:8: note: forward declaration of ‘_PyInterpreterFrame’ {aka ‘struct _PyInterpreterFrame’}
+         25 | struct _PyInterpreterFrame;
+            |        ^~~~~~~~~~~~~~~~~~~
+      src/greenlet/TPythonState.cpp: In member function ‘void greenlet::PythonState::operator>>(PyThreadState*)’:
+      src/greenlet/TPythonState.cpp:188:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘cframe’
+        188 |     tstate->cframe = this->cframe;
+            |             ^~~~~~
+      src/greenlet/TPythonState.cpp:188:28: error: ‘class greenlet::PythonState’ has no member named ‘cframe’
+        188 |     tstate->cframe = this->cframe;
+            |                            ^~~~~~
+      src/greenlet/TPythonState.cpp:202:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘c_recursion_remaining’; did you mean ‘py_recursion_remaining’?
+        202 |     tstate->c_recursion_remaining = C_RECURSION_LIMIT - this->c_recursion_depth;
+            |             ^~~~~~~~~~~~~~~~~~~~~
+            |             py_recursion_remaining
+      src/greenlet/TPythonState.cpp:202:37: error: ‘C_RECURSION_LIMIT’ was not declared in this scope
+        202 |     tstate->c_recursion_remaining = C_RECURSION_LIMIT - this->c_recursion_depth;
+            |                                     ^~~~~~~~~~~~~~~~~
+      src/greenlet/TPythonState.cpp:207:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘cframe’
+        207 |     tstate->cframe->current_frame = this->current_frame;
+            |             ^~~~~~
+      src/greenlet/TPythonState.cpp:213:13: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘trash’
+        213 |     tstate->trash.delete_nesting = this->trash_delete_nesting;
+            |             ^~~~~
+      src/greenlet/TPythonState.cpp: At global scope:
+      src/greenlet/TPythonState.cpp:273:6: error: variable or field ‘set_new_cframe’ declared void
+        273 | void PythonState::set_new_cframe(_PyCFrame& frame) noexcept
+            |      ^~~~~~~~~~~
+      src/greenlet/TPythonState.cpp:273:34: error: ‘_PyCFrame’ was not declared in this scope; did you mean ‘_frame’?
+        273 | void PythonState::set_new_cframe(_PyCFrame& frame) noexcept
+            |                                  ^~~~~~~~~
+            |                                  _frame
+      src/greenlet/TPythonState.cpp:273:45: error: ‘frame’ was not declared in this scope; did you mean ‘_frame’?
+        273 | void PythonState::set_new_cframe(_PyCFrame& frame) noexcept
+            |                                             ^~~~~
+            |                                             _frame
+      src/greenlet/greenlet.cpp: In function ‘PyObject* mod_get_tstate_trash_delete_nesting(PyObject*)’:
+      src/greenlet/greenlet.cpp:1341:36: error: ‘PyThreadState’ {aka ‘struct _ts’} has no member named ‘trash’
+       1341 |     return PyLong_FromLong(tstate->trash.delete_nesting);
+            |                                    ^~~~~
+      error: command '/usr/bin/x86_64-linux-gnu-g++' failed with exit code 1
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for greenlet
+  Building wheel for MarkupSafe (pyproject.toml): started
+  Building wheel for MarkupSafe (pyproject.toml): finished with status 'done'
+  Created wheel for MarkupSafe: filename=markupsafe-2.1.5-cp314-cp314-linux_x86_64.whl size=28262 sha256=e62fa25f55299399ba9ca932c08a086f28d7783d7696992daa0900f36c1bf4cb
+  Stored in directory: /var/lib/jenkins/.cache/pip/wheels/13/4a/2f/7d02f720498c547d1ebf5d2d39140674e9be655075f548a863
+  Building wheel for psycopg2-binary (pyproject.toml): started
+  Building wheel for psycopg2-binary (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  × Building wheel for psycopg2-binary (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [143 lines of output]
+      /tmp/pip-build-env-4ufu8_tj/overlay/lib/python3.14/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+      
+              ********************************************************************************
+              Please consider removing the following classifiers in favor of a SPDX license expression:
+      
+              License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)
+      
+              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+              ********************************************************************************
+      
+      !!
+        self._finalize_license_expression()
+      running bdist_wheel
+      running build
+      running build_py
+      creating build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/tz.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/sql.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/pool.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/extras.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/extensions.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/errors.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/errorcodes.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/_range.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/_json.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/_ipaddress.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      copying lib/__init__.py -> build/lib.linux-x86_64-cpython-314/psycopg2
+      running build_ext
+      building 'psycopg2._psycopg' extension
+      creating build/temp.linux-x86_64-cpython-314/psycopg
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_asis.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_asis.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_binary.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_binary.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_datetime.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_datetime.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_list.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_list.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_pboolean.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_pboolean.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_pdecimal.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_pdecimal.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_pfloat.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_pfloat.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_pint.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_pint.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/adapter_qstring.c -o build/temp.linux-x86_64-cpython-314/psycopg/adapter_qstring.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/aix_support.c -o build/temp.linux-x86_64-cpython-314/psycopg/aix_support.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/bytes_format.c -o build/temp.linux-x86_64-cpython-314/psycopg/bytes_format.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/column_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/column_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/connection_int.c -o build/temp.linux-x86_64-cpython-314/psycopg/connection_int.o -Wdeclaration-after-statement
+      psycopg/connection_int.c: In function ‘_conn_get_async_cursor’:
+      psycopg/connection_int.c:1050:5: warning: ‘PyWeakref_GetObject’ is deprecated [-Wdeprecated-declarations]
+       1050 |     if (!(py_curs = PyWeakref_GetObject(self->async_cursor))) {
+            |     ^~
+      In file included from /usr/include/python3.14/Python.h:116,
+                       from ./psycopg/psycopg.h:35,
+                       from psycopg/connection_int.c:28:
+      /usr/include/python3.14/weakrefobject.h:30:44: note: declared here
+         30 | Py_DEPRECATED(3.13) PyAPI_FUNC(PyObject *) PyWeakref_GetObject(PyObject *ref);
+            |                                            ^~~~~~~~~~~~~~~~~~~
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/connection_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/connection_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/conninfo_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/conninfo_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/cursor_int.c -o build/temp.linux-x86_64-cpython-314/psycopg/cursor_int.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/cursor_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/cursor_type.o -Wdeclaration-after-statement
+      psycopg/cursor_type.c: In function ‘curs_fetchone’:
+      psycopg/cursor_type.c:782:9: warning: ‘PyWeakref_GetObject’ is deprecated [-Wdeprecated-declarations]
+        782 |         && PyWeakref_GetObject(self->conn->async_cursor) == (PyObject*)self)
+            |         ^~
+      In file included from /usr/include/python3.14/Python.h:116,
+                       from ./psycopg/psycopg.h:35,
+                       from psycopg/cursor_type.c:28:
+      /usr/include/python3.14/weakrefobject.h:30:44: note: declared here
+         30 | Py_DEPRECATED(3.13) PyAPI_FUNC(PyObject *) PyWeakref_GetObject(PyObject *ref);
+            |                                            ^~~~~~~~~~~~~~~~~~~
+      psycopg/cursor_type.c: In function ‘curs_next_named’:
+      psycopg/cursor_type.c:829:9: warning: ‘PyWeakref_GetObject’ is deprecated [-Wdeprecated-declarations]
+        829 |         && PyWeakref_GetObject(self->conn->async_cursor) == (PyObject*)self)
+            |         ^~
+      /usr/include/python3.14/weakrefobject.h:30:44: note: declared here
+         30 | Py_DEPRECATED(3.13) PyAPI_FUNC(PyObject *) PyWeakref_GetObject(PyObject *ref);
+            |                                            ^~~~~~~~~~~~~~~~~~~
+      psycopg/cursor_type.c: In function ‘curs_fetchmany’:
+      psycopg/cursor_type.c:914:9: warning: ‘PyWeakref_GetObject’ is deprecated [-Wdeprecated-declarations]
+        914 |         && PyWeakref_GetObject(self->conn->async_cursor) == (PyObject*)self)
+            |         ^~
+      /usr/include/python3.14/weakrefobject.h:30:44: note: declared here
+         30 | Py_DEPRECATED(3.13) PyAPI_FUNC(PyObject *) PyWeakref_GetObject(PyObject *ref);
+            |                                            ^~~~~~~~~~~~~~~~~~~
+      psycopg/cursor_type.c: In function ‘curs_fetchall’:
+      psycopg/cursor_type.c:983:9: warning: ‘PyWeakref_GetObject’ is deprecated [-Wdeprecated-declarations]
+        983 |         && PyWeakref_GetObject(self->conn->async_cursor) == (PyObject*)self)
+            |         ^~
+      /usr/include/python3.14/weakrefobject.h:30:44: note: declared here
+         30 | Py_DEPRECATED(3.13) PyAPI_FUNC(PyObject *) PyWeakref_GetObject(PyObject *ref);
+            |                                            ^~~~~~~~~~~~~~~~~~~
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/diagnostics_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/diagnostics_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/error_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/error_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/green.c -o build/temp.linux-x86_64-cpython-314/psycopg/green.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/libpq_support.c -o build/temp.linux-x86_64-cpython-314/psycopg/libpq_support.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/lobject_int.c -o build/temp.linux-x86_64-cpython-314/psycopg/lobject_int.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/lobject_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/lobject_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/microprotocols.c -o build/temp.linux-x86_64-cpython-314/psycopg/microprotocols.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/microprotocols_proto.c -o build/temp.linux-x86_64-cpython-314/psycopg/microprotocols_proto.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/notify_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/notify_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/pqpath.c -o build/temp.linux-x86_64-cpython-314/psycopg/pqpath.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/psycopgmodule.c -o build/temp.linux-x86_64-cpython-314/psycopg/psycopgmodule.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/replication_connection_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/replication_connection_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/replication_cursor_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/replication_cursor_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/replication_message_type.c -o build/temp.linux-x86_64-cpython-314/psycopg/replication_message_type.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/solaris_support.c -o build/temp.linux-x86_64-cpython-314/psycopg/solaris_support.o -Wdeclaration-after-statement
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/typecast.c -o build/temp.linux-x86_64-cpython-314/psycopg/typecast.o -Wdeclaration-after-statement
+      In file included from ./psycopg/psycopg.h:38,
+                       from psycopg/typecast.c:28:
+      In function ‘typecast_array_scan’,
+          inlined from ‘typecast_GENERIC_ARRAY_cast’ at ./psycopg/typecast_array.c:275:9:
+      ./psycopg/config.h:58:25: warning: ‘%s’ directive argument is null [-Wformat-overflow=]
+         58 |         fprintf(stderr, "[%d] " fmt "\n", (int) getpid() , ## args)
+            |                         ^~~~~~~
+      ./psycopg/typecast_array.c:185:9: note: in expansion of macro ‘Dprintf’
+        185 |         Dprintf("typecast_array_scan: state = %d,"
+            |         ^~~~~~~
+      ./psycopg/config.h:58:25: warning: ‘%s’ directive argument is null [-Wformat-overflow=]
+         58 |         fprintf(stderr, "[%d] " fmt "\n", (int) getpid() , ## args)
+            |                         ^~~~~~~
+      ./psycopg/typecast_array.c:185:9: note: in expansion of macro ‘Dprintf’
+        185 |         Dprintf("typecast_array_scan: state = %d,"
+            |         ^~~~~~~
+      ./psycopg/config.h:58:25: warning: ‘%s’ directive argument is null [-Wformat-overflow=]
+         58 |         fprintf(stderr, "[%d] " fmt "\n", (int) getpid() , ## args)
+            |                         ^~~~~~~
+      ./psycopg/typecast_array.c:185:9: note: in expansion of macro ‘Dprintf’
+        185 |         Dprintf("typecast_array_scan: state = %d,"
+            |         ^~~~~~~
+      ./psycopg/config.h:58:25: warning: ‘%s’ directive argument is null [-Wformat-overflow=]
+         58 |         fprintf(stderr, "[%d] " fmt "\n", (int) getpid() , ## args)
+            |                         ^~~~~~~
+      ./psycopg/typecast_array.c:185:9: note: in expansion of macro ‘Dprintf’
+        185 |         Dprintf("typecast_array_scan: state = %d,"
+            |         ^~~~~~~
+      x86_64-linux-gnu-gcc -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC "-DPSYCOPG_VERSION=2.9.9 (dt dec pq3 ext lo64)" -DPSYCOPG_DEBUG=1 -DPG_VERSION_NUM=180004 -DHAVE_LO64=1 -DPSYCOPG_DEBUG=1 -I/var/lib/jenkins/workspace/Python-Project/venv/include -I/usr/include/python3.14 -I. -I/usr/include/postgresql -I/usr/include/postgresql/18/server -I/usr/include/libxml2 -c psycopg/utils.c -o build/temp.linux-x86_64-cpython-314/psycopg/utils.o -Wdeclaration-after-statement
+      psycopg/utils.c: In function ‘psyco_is_main_interp’:
+      psycopg/utils.c:397:12: error: implicit declaration of function ‘_PyInterpreterState_Get’; did you mean ‘PyInterpreterState_Get’? [-Wimplicit-function-declaration]
+        397 |     return _PyInterpreterState_Get() == PyInterpreterState_Main();
+            |            ^~~~~~~~~~~~~~~~~~~~~~~
+            |            PyInterpreterState_Get
+      psycopg/utils.c:397:38: warning: comparison between pointer and integer
+        397 |     return _PyInterpreterState_Get() == PyInterpreterState_Main();
+            |                                      ^~
+      error: command '/usr/bin/x86_64-linux-gnu-gcc' failed with exit code 1
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for psycopg2-binary
+  Building wheel for coverage (pyproject.toml): started
+  Building wheel for coverage (pyproject.toml): finished with status 'done'
+  Created wheel for coverage: filename=coverage-7.3.1-py3-none-any.whl size=194237 sha256=94eda868b0aac107eb8018108ddfd07b811c6590c5ac350eb416a2b8e34ff692
+  Stored in directory: /var/lib/jenkins/.cache/pip/wheels/d5/a4/e2/8ddc90d1b96051cf7896719b8f38d11d979edce20bdaafbc22
+Successfully built MarkupSafe coverage
+Failed to build greenlet psycopg2-binary
+error: failed-wheel-build-for-install
+
+× Failed to build installable wheels for some pyproject.toml based projects
+╰─> greenlet, psycopg2-binary
+[8mha:////4PIEnnSNXgXTSx4q1lHeCKjoIu4ZJjU7myEHdaE//agjAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiGoSEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQHhgNoTvgAAAA==[0m[Pipeline] }
+[8mha:////4JXgdvdz+995uE2oU59T1EEc2ig6iuEOkPB92pXN00e6AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCgqEqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQH+Ao9BvgAAAA==[0m[Pipeline] // stage
+[8mha:////4BsnoW8WAD8Iw6IqeAt6RTGDca1rEHzfq4ulMS1RU+EcAAAAox+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMJBiA5R0VppeIFJjHFi3QX7QlLxIr7GH4iIRMVWO9PM641lijhydKqx1HpKlVdd6N301MCxvQYeVMMXVTElDlaVdii5tqcZSxaLeVmOhcbKUhU4eXKCtW7MwxTBkCvOEid30Mh9fccTmZ7KYqJ8YYzY3Po6Mf06fwMYu06Q77aCbP8BK1nRVL0AAAA=[0m[Pipeline] }
+[8mha:////4Cm/7hJdyh+YccuoTVnJC8AQR6g4m8Sgeh44aqW6XGUgAAAAoh+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMIRUCIqWisNLzCJMU6su2BfSCpexNf4AxGRqNhqZ5p5vbFMEUeOTjWWWk+p8qoLvZueGji218CDaviiKqbEwarSDiXX9jRjyWIxL8ux0FhZqgInT06w1o15mCIYcsVZ4uQOGrmv73gi01NZTJQvjBGbW18npl/nbwBj1wny3VaQ7T845dX3vQAAAA==[0m[Pipeline] // node
+[8mha:////4FOBfpTwvKJVn7NRIDw96CMwzblhOti1HZiOq0fxd795AAAAoh+LCAAAAAAAAP9tjbEOgjAURS8YB1dHP6IkrMbJtWHxCyrUWmjeg/YhTH6Rv+Y/SCRx8k73nOW83timiBNHp1pLnadUe9WH0S1PTRy7W+BJtXxVNVPiYFVlp4obe16xYrFYl+XYaOws1YGTJyfY69Y8TBEMueIicXFHjdw3A57I9FIWE+ULc8ThPjaJ6df5G8Dc94K8LAVZ+QF+r3LHvQAAAA==[0m[Pipeline] End of Pipeline
+ERROR: script returned exit code 1
+Finished: FAILURE

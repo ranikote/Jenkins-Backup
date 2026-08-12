@@ -1,0 +1,1 @@
+{"stages":[{"id":"2","name":"System Generated","children":[],"state":"aborted","type":"PIPELINE_START","title":"System Generated","isSequential":false,"synthetic":true,"placeholder":true,"pauseDurationMillis":0,"totalDurationMillis":22511,"startTimeMillis":1785482549606,"url":"/job/Pipeline-job/5/stages/?selected-node=2"}],"complete":true}

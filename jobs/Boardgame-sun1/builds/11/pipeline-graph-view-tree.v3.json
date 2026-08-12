@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Tool Install","children":[],"state":"failure","type":"STAGE","title":"Tool Install","isSequential":false,"synthetic":true,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":60,"startTimeMillis":1785761797653,"agent":"built-in","url":"/job/Boardgame-sun1/11/stages/?selected-node=6"}],"complete":true}

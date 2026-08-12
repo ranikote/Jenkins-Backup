@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Hello","children":[],"state":"success","type":"STAGE","title":"Hello","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":31,"startTimeMillis":1782112843039,"agent":"local-agent2","url":"/job/downstream/6/stages/?selected-node=6"}],"complete":true}

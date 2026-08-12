@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Hello","children":[],"state":"success","type":"STAGE","title":"Hello","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":41,"startTimeMillis":1786248896815,"agent":"built-in","url":"/job/EF/1/stages/?selected-node=6"}],"complete":true}

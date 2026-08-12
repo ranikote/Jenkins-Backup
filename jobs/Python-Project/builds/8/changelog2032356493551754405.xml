@@ -1,0 +1,9 @@
+commit c9217be59f07ae80c0db23e25205987f3e5ea5a0
+tree a364986ad0c57404e6a6bdc8055eab6b15ff61c2
+parent 1d156eb64a6be4fffe7eeac6b489bf9b1d6f0bb1
+author ranikote <106727161+ranikote@users.noreply.github.com> 2026-08-08 16:06:20 +0530
+committer GitHub <noreply@github.com> 2026-08-08 16:06:20 +0530
+
+    Update requirements.txt
+
+:100644 100644 21a2bfd058213c881d78961019fae76b8288f3a2 3b8ab96d4640a2b662491b3dd1969315626c10fa M	requirements.txt

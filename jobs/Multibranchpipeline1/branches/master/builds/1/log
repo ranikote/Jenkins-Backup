@@ -1,0 +1,31 @@
+Branch indexing
+ > /usr/bin/git rev-parse --resolve-git-dir /var/lib/jenkins/caches/git-bfbfdcb0e0ae35973b6a45229aa9f0b8/.git # timeout=10
+Setting origin to https://github.com/ranikote/addressbook.git
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/addressbook.git # timeout=10
+Fetching origin...
+Fetching upstream changes from origin
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git config --get remote.origin.url # timeout=10
+ > /usr/bin/git fetch --no-tags --force --progress -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+Seen branch in repository origin/Branch1
+Seen branch in repository origin/Branch2
+Seen branch in repository origin/Dev
+Seen branch in repository origin/master
+Seen branch in repository origin/snyk-fix-ed71fc4d0deaa9a0f18bb6985df41afd
+Seen 5 remote branches
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1761)
+	at java.base/java.lang.ProcessImpl.waitFor(ProcessImpl.java:425)
+	at hudson.Proc$LocalProc.join(Proc.java:325)
+	at hudson.Proc.joinWithTimeout(Proc.java:169)
+	at PluginClassLoader for git-client//org.jenkinsci.plugins.gitclient.CliGitAPIImpl.launchCommandIn(CliGitAPIImpl.java:2841)
+	at PluginClassLoader for git-client//org.jenkinsci.plugins.gitclient.CliGitAPIImpl.launchCommandWithCredentials(CliGitAPIImpl.java:2189)
+	at PluginClassLoader for git-client//org.jenkinsci.plugins.gitclient.CliGitAPIImpl$1.execute(CliGitAPIImpl.java:638)
+	at PluginClassLoader for git//jenkins.plugins.git.GitSCMFileSystem$BuilderImpl.build(GitSCMFileSystem.java:451)
+	at PluginClassLoader for scm-api//jenkins.scm.api.SCMFileSystem.of(SCMFileSystem.java:316)
+	at PluginClassLoader for workflow-multibranch//org.jenkinsci.plugins.workflow.multibranch.SCMBinder.create(SCMBinder.java:109)
+	at PluginClassLoader for workflow-job//org.jenkinsci.plugins.workflow.job.WorkflowRun.run(WorkflowRun.java:320)
+	at hudson.model.ResourceController.execute(ResourceController.java:97)
+	at hudson.model.Executor.run(Executor.java:456)
+Finished: FAILURE

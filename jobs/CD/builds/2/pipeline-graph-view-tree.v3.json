@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Hello","children":[],"state":"success","type":"STAGE","title":"Hello","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":43,"startTimeMillis":1786248826879,"agent":"built-in","url":"/job/CD/2/stages/?selected-node=6"}],"complete":true}

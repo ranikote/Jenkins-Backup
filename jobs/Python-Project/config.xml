@@ -1,0 +1,91 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@1571.1580.v18e46842c125">
+  <actions>
+    <org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobAction plugin="pipeline-model-definition@2.2291.v2934911987b_6"/>
+    <org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobPropertyTrackerAction plugin="pipeline-model-definition@2.2291.v2934911987b_6">
+      <jobProperties/>
+      <triggers/>
+      <parameters/>
+      <options/>
+    </org.jenkinsci.plugins.pipeline.modeldefinition.actions.DeclarativeJobPropertyTrackerAction>
+  </actions>
+  <description></description>
+  <keepDependencies>false</keepDependencies>
+  <properties/>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition" plugin="workflow-cps@4331.v9d06ed4658ff">
+    <script>pipeline {
+    agent any
+      environment {
+        SCANNER_HOME = tool &apos;Sonar&apos;
+        SONAR_TOKEN = credentials(&apos;Sonarqube&apos;)
+    }
+
+    stages {
+
+        stage(&apos;Git Checkout&apos;) {
+            steps {
+                git branch: &apos;main&apos;,
+                    url: &apos;https://github.com/ranikote/Python-for-sonarqube.git&apos;
+            }
+        }
+
+        stage(&apos;Check Files&apos;) {
+            steps {
+                sh &apos;&apos;&apos;
+                    pwd
+                    echo &quot;Files in workspace:&quot;
+                    ls -la
+                    echo &quot;Searching for requirements.txt:&quot;
+                    find . -name requirements.txt -type f
+                &apos;&apos;&apos;
+            }
+        }
+
+        stage(&apos;Install Dependencies&apos;) {
+            steps {
+                sh &apos;&apos;&apos;
+                    rm -rf venv
+                    python3 -m venv venv
+                    chmod -R 755 venv
+
+                    venv/bin/pip install --upgrade pip
+
+                    echo &quot;Installing requirements...&quot;
+                    venv/bin/pip install -r requirements.txt
+                &apos;&apos;&apos;
+            }
+        }
+        stage(&apos;Test&apos;) {
+    steps {
+        sh &apos;&apos;&apos;
+            bash -c &quot;
+            source venv/bin/activate
+            pytest --cov=app --cov-report=xml
+            pytest --cov=app --cov-report=term-missing --disable-warnings
+            &quot;
+        &apos;&apos;&apos;
+    }
+}
+
+stage(&apos;Sonar&apos;) {
+    steps {
+        withSonarQubeEnv(&apos;sonarqube&apos;) {
+            sh &apos;&apos;&apos;
+                $SCANNER_HOME/bin/sonar-scanner \
+                -Dsonar.projectKey=Python-project \
+                -Dsonar.projectName=Python-project \
+                -Dsonar.exclusions=venv/** \
+                -Dsonar.sources=. \
+                -Dsonar.python.coverage.reportPaths=coverage.xml
+            &apos;&apos;&apos;
+        }
+    }
+}
+
+    }
+}</script>
+    <sandbox>true</sandbox>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>

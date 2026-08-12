@@ -1,0 +1,1 @@
+{"steps":[{"id":"7","name":"rm -rf venv\n            python3 -m venv venv\n            chmod -R 755 venv\n            venv/bin/pip install --upgrade pip\n            venv/bin/pip install -r requirements.txt","state":"failure","type":"STEP","title":"","pauseDurationMillis":0,"totalDurationMillis":8648,"startTimeMillis":1786185052841,"stageId":"6","flags":{}}],"runIsComplete":true}

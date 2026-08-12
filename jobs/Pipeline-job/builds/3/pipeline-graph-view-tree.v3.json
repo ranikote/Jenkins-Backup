@@ -1,0 +1,1 @@
+{"stages":[{"id":"6","name":"Hello","children":[],"state":"success","type":"STAGE","title":"Hello","isSequential":false,"synthetic":false,"placeholder":false,"pauseDurationMillis":0,"totalDurationMillis":100,"startTimeMillis":1782023216069,"agent":"local-agent","url":"/job/Pipeline-job/3/stages/?selected-node=6"}],"complete":true}

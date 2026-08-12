@@ -1,0 +1,251 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+[8mha:////4LPFwam+F8HSicfoEKarPbMYmG3qlRJQ3wf6MBYE5txmAAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4FXFHCVeByRI+J1v/ZWxZqrnTAcmAqJK4Z0CeQlKESJCAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4L+atXfZ2QE1uczuTb7jT6KTrZcTDaIQ1NaiCu7zEUF0AAAAoR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAz2EgZR/eT83ILSktQifY2k0sycEt3MPE19AHHxbH3KAAAA[0mJenkins in /var/lib/jenkins/workspace/Nodejs-coverage
+[8mha:////4KMhbHDq/TKNRQN9ep0vA4O1OaXR8Cg08UdSH37v4869AAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4HZ/UlLVGpl1JYlWwDm2/Wx3EoY1VxbWJt17OO2wZjfOAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gQkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jc09154wAAAAA==[0m[Pipeline] withCredentials
+Masking supported pattern matches of $SONAR_TOKEN
+[8mha:////4AP2Xljx4Ms0TvNdhtaygw1D8lqhx/8x+xbvwmeolxRaAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0ggUxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jek7ggRwAAAAA==[0m[Pipeline] {
+[8mha:////4LNOzMzY4c+yBzJR1uTt/LH9PDX5j4Sfx33gQdh31RWlAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gwExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jcChmMxwAAAAA==[0m[Pipeline] stage
+[8mha:////4NVE8OWmuKmpF0GKjTqVUCSSN0bhe2WYURuLKpPYu85lAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0BAkxsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfpX/cvwAAAAA==[0m[Pipeline] { (Git Checkout)
+[8mha:////4NEzS2ooS6nBd9xeXFVOc+WYUjbapnOrfaBtfQZR3QVFAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaoyVLaHxBMgiwpL/WWDdrTyRV/MOEjexcpJJ5k3zXm9Y5wQnSpZ7g73DrB2PYbR18YlSfws0cU9XrgkzBcOlmSR15rygpGJgCWtgJWBjUAfKDm2BrfDqodqg0LaXkup3FNC4boAnMFHNRaXyhTnB7j52mfDn+SuAORZg+9pD/AAeoCAqvAAAAA==[0m[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+ > /usr/bin/git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/Nodejs-coverage/.git # timeout=10
+Fetching changes from the remote Git repository
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/NodejS-JEST.git # timeout=10
+Fetching upstream changes from https://github.com/ranikote/NodejS-JEST.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/NodejS-JEST.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision cc31b78bf6d3b84869e5ccc4962628eee6b97b97 (refs/remotes/origin/main)
+ > /usr/bin/git config core.sparsecheckout # timeout=10
+ > /usr/bin/git checkout -f cc31b78bf6d3b84869e5ccc4962628eee6b97b97 # timeout=10
+ > /usr/bin/git branch -a -v --no-abbrev # timeout=10
+ > /usr/bin/git branch -D main # timeout=10
+ > /usr/bin/git checkout -b main cc31b78bf6d3b84869e5ccc4962628eee6b97b97 # timeout=10
+Commit message: "Delete .npmrc"
+ > /usr/bin/git rev-list --no-walk cc31b78bf6d3b84869e5ccc4962628eee6b97b97 # timeout=10
+[8mha:////4OMxRbb3cgn1cxDGKfwxiFCjEKDNDaSo42G8c0wWtxTrAAAAox+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMKBDglR0VppeIFJjHFi3QX7QlLxIr7GH4iIRMVWO9PM641lijhydKqx1HpKlVdd6N301MCxvQYeVMMXVTElDlaVdii5tqcZSxaLeVmOhcbKUhU4eXKCtW7MwxTBkCvOEid30Mh9fccTmZ7KYqJ8YYzY3Po6Mf06fwMYu06Q77aCbP8Brmfz270AAAA=[0m[Pipeline] }
+[8mha:////4Po/aKLLSTTfrFJVBdbxzxs6NDxrdnTaoiD05iqRy8pKAAAAox+LCAAAAAAAAP9tjTESgjAQRT84FraWHiIMlYVjZZuh8QQRYgxkdjFZhMoTeTXvICMzVv7qv9e81xvrFHHk6FRrqfOUaq/6MLj5qZFjdw08qpYvqmZKHKyq7FhxY08LViwWy7IcK42NpTpw8uQEW92ahymCIVecJc7uoJH75o4nMj2XxUT5whSxuw1NYvp1/gYw9b0gL0tBtv8Aj1Msdr0AAAA=[0m[Pipeline] // stage
+[8mha:////4PUtL/Orzyv0j5nMWhZvIfcQeX6MVTvGPcPr2b2bokQiAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQjKGgQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHIHYMxWb7OZZvfPyORMEAAAA=[0m[Pipeline] stage
+[8mha:////4KzTK3eNLGGkGETmsoIV9KiERqv+bWpZim9uV1OzNT2RAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUwIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLdfrbD/Cw+y7kUycIAAAA=[0m[Pipeline] { (Dependencies)
+[8mha:////4PLghpmZ/3vlJO9oteQfK+BG+UqZCtiCm6ODTkfCuPjCAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUCDbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxAbNWnxXCAAAA[0m[Pipeline] nodejs
+[8mha:////4A5pFtqX6Mu85xxoVoXBP2M5cdz2BDUNriW2P/zJsaFSAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUSDAhpq5RFk4QmhDSRv+Xn5R24kRcjTvQUokJD5ZtyXqvNxSR4UTsRGOx9RhrL7rQuymJgbi9BhpEQxdRE0YKVig7KDK2WqqiZGFRlsNKwtpiHSh6dAk2stEPXQaNrjwnnrajhNybOzwhkxM5aU7fMjJsb72JhD/OXwCMXYJ8t5/tMD+LD5WQ+PfCAAAA[0m[Pipeline] {
+[8mha:////4CvIZ7ZCrQOsK7XJ2YvYTy9KCKqLH+SJOArHcr2laZmdAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCmgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN7LjSKW+AAAA[0m[Pipeline] sh
++ npm install
+
+up to date, audited 291 packages in 3s
+
+32 packages are looking for funding
+  run `npm fund` for details
+
+9 vulnerabilities (1 low, 2 moderate, 6 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+[8mha:////4Mn1Qod0oDJPmsB+osrLGqSYwfeCrNZ6gjcxpr6UjTg7AAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiCkSBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQGOY4V7vgAAAA==[0m[Pipeline] }
+[8mha:////4EMeTM0sPZqgN7TEKoW9r4APDNXpDGJGDiQfemNyWSnbAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiJAokRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g3N4dT9vgAAAA==[0m[Pipeline] // nodejs
+[8mha:////4FAHqmvjXWgbWTJEmriWNBhYuWM2oYT6YsNmEwYm9PrkAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiRIUQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7N8un7Ki+AAAA[0m[Pipeline] }
+[8mha:////4Bdt+XDXwZuEAmd6BIJlNoHTpYTtzITKZOcP/ZKnvdbBAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOICaRFVWisNLzCxMU6sO2M7JBUv4mv8AYtIVGyx2tlmXm9YxwAnDgZ7TYOl2Fn0bjR54cRhuDqesOcLdkyRncZWTy0r3SzYctKwpChhJWCjqXMcLZkEW9HLh6ycJFOdU8jfUUBp1R2eUIhsTjKkL8wBdrdRRaaf568AZu8TlPU+16H+AAjcDMm+AAAA[0m[Pipeline] // stage
+[8mha:////4O3WyBBuD1RrELdyJwOGeHbGjZdSlV692z2I5wVxSbZzAAAAph+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYQjKGgQFa3lhheY2Bgn1l2wLyQVL+Jr/IFAJCq22llpNc8XlDnBgZKXjcM2YK6D7GLvpyYHSu0l0iAbOsuaMFN0UrtBk3XHGTWxgzmigIWCpcM6Ug7oGVaqMXdTRYO+OnGatr2CItgbPECoycwm8RfGBOtrbzPhz/NXAGPHIHYMxXbzOZZvT5Ty88EAAAA=[0m[Pipeline] stage
+[8mha:////4BL+7Gc5fewmqNBpTZ5Aqe4t9MaJ/nwj4nIubmdKH5SJAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycohUdEVMrFEXThCaEJJG/7dJSjpxIq7GHWipxIQHy7ZkvdcbyhjgRMFwp7GzGFvLez+aOfFMobt5ytzRlbeEkbzmjc4NKX1ea0NJw6qCwUbAVmPrKVo0CXbCyYesvERTXVKYt6MAZtUATyjETE4ypG+ZAuzvo4qEP85fAEx9AlYfFquXZ/kBAsTc3cIAAAA=[0m[Pipeline] { (Test)
+[8mha:////4LVSf3WyMzA8tBhJZrmQZwNxmZ7m4U7rI2a1XnzyCXulAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUKiNiYo2ycILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMUAJwqGOY2dxdha1vvRzIllCt3NU2aOrqwljOQ1EzoLUvq8VkFJw6qihA2HrcbWU7RoEuy4kw9Ze4mmvqQwb0cOpVUDPKHgMznJkL5lCrC/jyoS/jh/ATD1CcqmWeywPKsPpnFij8IAAAA=[0m[Pipeline] nodejs
+[8mha:////4CJnfsecbktpAq3Ed7xaRjfdhXUL+N6gXpapwtHfII5wAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUAjbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxAd6e6VPCAAAA[0m[Pipeline] {
+[8mha:////4FamXD7U0voquOdmiGfsZYDhTjFo5qHEzimp8izXenDeAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiIagQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN38C26S+AAAA[0m[Pipeline] sh
++ npm run test
+
+> unit_test_nodejs@1.0.0 test
+> jest --coverage
+
+PASS ./run.test.js
+  concat
+    ✓ GIVEN an array contains an object where id is 10 and name is Lucky, WHEN function is called,THEN it should return an additional key id_name containing 10 - Lucky (4 ms)
+  addition
+    ✓ GIVEN two numbers 10 and 20, WHEN function is called, THEN it should return 30 (1 ms)
+
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |     100 |      100 |     100 |     100 |                   
+ run.js   |     100 |      100 |     100 |     100 |                   
+----------|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        0.516 s, estimated 1 s
+Ran all test suites.
+[8mha:////4Eot1v6EJiyCErkYXbvC8cpE2yz1GZvq6Ew2ORX5IUBOAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiIUSDqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQHjyRvdvgAAAA==[0m[Pipeline] }
+[8mha:////4F5NLLQcFgZJzmgCTQMEeS7/7oOo2CWNcj5WmSHulIaBAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIiQUGBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDyFBu95/avQHljyOIvgAAAA==[0m[Pipeline] // nodejs
+[8mha:////4MdSgPpxvyzutHRopg74TwYaJfnc4g15RJfaO3A+jjRBAAAApB+LCAAAAAAAAP9tjbEOwiAURV9rHFwd/QiadDIxTq6ExS/AFhFK3qNApZNf5K/5D6JNnLzDzT13Oc8XrGOAIwXNrMLBYOwM827SZbFMYbg6yszShXWEkZxiQmVBvTotKCgpWFLVsOKwUdg5igZ1gi238i4bJ1E35xTKd+BQm36EB1S8mJMM6QtzgN1t6iPhz/NXALP3Cep2/6n2DaYNcg6+AAAA[0m[Pipeline] }
+[8mha:////4JyJuBZCxZkXWgUJchU1hiRIY9jW/prixzVXkBfX7eMmAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOIi6BCiSmu54QUmNsaJdWdsh6TiRXyNPxCIRMUWq51t5vmCZYpw5GixNdQ5So3D4Hs7LRw4dhfPA7Z8xoYpsTcozSBZm3pGydnAnKKEhYCVocZzcmQzrEWr7qryimx1ynH6DgJKp2/wgEJM5qxi/sIYYXPtdWL6ef4KYAwhQ7nbf2r7BrmPJ1y+AAAA[0m[Pipeline] // stage
+[8mha:////4FmfRVEmP8hUjgBFA2uAuDRVs/pFNcapaWEmjn6ADkhrAAAApx+LCAAAAAAAAP9tjTEOwjAQBM9BKWgpeYSDhESDqGgtN7zAxMY4se6CfSGpeBFf4w8EIlGx1c5Kq3m+oMwJDpS8bBy2AXMdZBd7PzU5UGovkQbZ0FnWhJmik9oNmqw7zqiJHcwRBSwULB3WkXJAz7BSjbmbKhr01YnTtO0VFMHe4AFCTWY2ib8wJlhfe5sJf56/Ahg7BrFjKLabz7F8A15M2Z7BAAAA[0m[Pipeline] stage
+[8mha:////4JoDV7rRu48ozz94TrZFfQSb7dS+MFKjQLqnTWL0aDd/AAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycogUxIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLDbrb9/Cw+ty4Up8IAAAA=[0m[Pipeline] { (SonarQube Analysis)
+[8mha:////4HkbowyPd6Ktw+mlnkEks2UmMqtJO6NuiPEbEAYjO6+BAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycohUwIiYukZZOEFoQkgb/V9+UtqJE3E17kBLJSY8WLYl673eUESGE7ETjcXWY6y96ELvpiQG4vYaaBANXURNGClYoeygyNhqqYqShUVZDisJa4t1oOjRJdjIRj90GTS68px42o4Scm/u8IRMTuSkOX3LyLC99SYS/jh/ATB2CfLDbrb9/Cw+2YMO4MIAAAA=[0m[Pipeline] nodejs
+[8mha:////4KnVCtuVaFfERmlPzWcBn88W1IhYbjKKWvE+Aawyp3QIAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+DOrAycohUoiNiYo26cILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMYAJwqGO42dxdha3vvRzIlnCt3NU+aOrrwljOQ1b3RuSOnzWhtKGlYVDDYCthpbT9GiSbATTj5k5SWa6pLCvB0FMKsGeEIhZnKSIX3LFGB/H1Uk/HH+AmDqE7D6sFi9PMsPfTawssIAAAA=[0m[Pipeline] {
+[8mha:////4O9yLWKOENat3cjd/fAFYfQEaeoKUrSqx20K1gjJ/A6lAAAAph+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0KBtiYo2ycILQhJA0+r9NUtKJE3E17kBLJSY8WLYl673eUMUAJwqGOY2dxdha1vvRzIllCt3NU2aOrqwljOQ1EzoLUvq8VkFJw6qihA2HrcbWU7RoEuy4kw9Ze4mmvqQwb0cOpVUDPKHgMznJkL5lCrC/jyoS/jh/ATD1CcqmWeywPKsPBdk7bsIAAAA=[0m[Pipeline] script
+[8mha:////4EEw6cEXQuRY2jbxkWVy6kFZ5PbonXomei6KIOUhidHiAAAApx+LCAAAAAAAAP9tjTEOwjAUQ3+LOrAycoh0ACbE1DXKwglCE0La6P/yk9JOnIircQdaKjHhwbItWe/1hiIynIidaCy2HmPtRRd6NyUxELfXQINo6CJqwkjBCmUHRcZWS1WULCzKclhJWFusA0WPLsFGNvqhy6DRlefE03aUkHtzhydkciInzelbRobtrTeR8Mf5C4CxS5Dv9rMd5mfxASMfXIzCAAAA[0m[Pipeline] {
+[8mha:////4DUCTCKdbTVOKmwdTOirXhgVWULozZnfyByYzBH9KdPGAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIGgQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGPIUG53n9qHN6Ew6eS+AAAA[0m[Pipeline] tool
+Unpacking https://repo1.maven.org/maven2/org/sonarsource/scanner/cli/sonar-scanner-cli/8.1.0.6389/sonar-scanner-cli-8.1.0.6389.zip to /var/lib/jenkins/tools/hudson.plugins.sonar.SonarRunnerInstallation/Sonar on Jenkins
+[8mha:////4P6XvCECRIIp04yyf4k4IWJjwqwxRKMU3gwq0xvdpW7CAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSIESBqNJabniBiY1xYt0Z2yGpeBFf4w8EIlGxxWpnm3m+YJkiHDlabA11jlLjMPjeTgsHjt3F84Atn7FhSuwNSjNI1qaeUXI2MKcoYSFgZajxnBzZDGvRqruqvCJbnXKcvoOA0ukbPKAQkzmrmL8wRthce52Yfp6/AhhDhnK7+9Q+vAHgAfL9vgAAAA==[0m[Pipeline] sh
++ /var/lib/jenkins/tools/hudson.plugins.sonar.SonarRunnerInstallation/Sonar/bin/sonar-scanner -Dsonar.projectName=NodejsTest -Dsonar.projectKey=Nodejsproject -Dsonar.sources=. -Dsonar.tests=. -Dsonar.test.inclusions=**/*.test.js -Dsonar.javascript.lcov.reportPaths=coverage/lcov.info -Dsonar.host.url=http://localhost:9000 -Dsonar.token=****
+15:42:18.563 INFO  Scanner configuration file: /var/lib/jenkins/tools/hudson.plugins.sonar.SonarRunnerInstallation/Sonar/conf/sonar-scanner.properties
+15:42:18.567 INFO  Project root configuration file: NONE
+15:42:18.608 INFO  SonarScanner CLI 8.1.0.6389
+15:42:18.630 INFO  Linux 7.0.0-27-generic amd64
+15:42:20.830 INFO  Communicating with SonarQube Community Build 26.5.0.122743
+15:42:20.833 INFO  JRE provisioning: os[linux], arch[x86_64]
+15:42:21.706 INFO  Starting SonarScanner Engine...
+15:42:21.707 INFO  Java 21.0.9 Eclipse Adoptium (64-bit)
+15:42:24.519 INFO  Load global settings
+15:42:24.747 INFO  Load global settings (done) | time=229ms
+15:42:24.757 INFO  Server id: 147B411E-AZ_ILSzIm3MLsSST-Lah
+15:42:24.786 INFO  Loading required plugins
+15:42:24.787 INFO  Load plugins index
+15:42:24.836 INFO  Load plugins index (done) | time=49ms
+15:42:24.838 INFO  Load/download plugins
+15:42:24.951 INFO  Load/download plugins (done) | time=114ms
+15:42:25.941 INFO  Process project properties
+15:42:25.987 INFO  Process project properties (done) | time=45ms
+15:42:26.019 INFO  Project key: Nodejsproject
+15:42:26.023 INFO  Base dir: /var/lib/jenkins/workspace/Nodejs-coverage
+15:42:26.026 INFO  Working dir: /var/lib/jenkins/workspace/Nodejs-coverage/.scannerwork
+15:42:26.067 INFO  Load project settings for component key: 'Nodejsproject'
+15:42:26.098 INFO  Load project settings for component key: 'Nodejsproject' (done) | time=30ms
+15:42:26.192 INFO  Load project branches
+15:42:26.225 INFO  Load project branches (done) | time=33ms
+15:42:26.228 INFO  Load branch configuration
+15:42:26.238 INFO  Auto detected BRANCH configuration with source null using com.github.mc1arke.sonarqube.plugin.scanner.autoconfiguration.JenkinsAutoConfigurer
+15:42:26.238 INFO  Load branch configuration (done) | time=9ms
+15:42:26.284 INFO  Load quality profiles
+15:42:26.421 INFO  Load quality profiles (done) | time=137ms
+15:42:26.446 INFO  Auto-configuring with CI 'Jenkins'
+15:42:26.585 INFO  Load active rules
+15:42:27.548 INFO  Load active rules (done) | time=966ms
+15:42:27.569 INFO  Load analysis cache
+15:42:27.581 INFO  Load analysis cache (404) | time=12ms
+15:42:27.935 INFO  Preprocessing files...
+15:42:30.280 INFO  7 languages detected in 4112 preprocessed files (done) | time=2343ms
+15:42:30.281 INFO  4140 files ignored because of inclusion/exclusion patterns
+15:42:30.282 INFO  28 files ignored because of scm ignore settings
+15:42:30.286 INFO  Loading plugins for detected languages
+15:42:30.287 INFO  Load/download plugins
+15:42:30.391 INFO  Load/download plugins (done) | time=104ms
+15:42:30.940 INFO  Load project repositories
+15:42:31.139 INFO  Load project repositories (done) | time=199ms
+15:42:31.178 INFO  Indexing files...
+15:42:31.179 INFO  Project configuration:
+15:42:31.179 INFO    Excluded sources: **/*.test.js
+15:42:31.180 INFO    Included tests: **/*.test.js
+15:42:31.658 INFO  1352 files indexed (done) | time=479ms
+15:42:31.659 INFO  Quality profile for css: Sonar way
+15:42:31.660 INFO  Quality profile for js: Sonar way
+15:42:31.660 INFO  Quality profile for json: Sonar way
+15:42:31.661 INFO  Quality profile for web: Sonar way
+15:42:31.661 INFO  Quality profile for xml: Sonar way
+15:42:31.662 INFO  Quality profile for yaml: Sonar way
+15:42:31.663 INFO  ------------- Run sensors on module NodejsTest
+15:42:31.722 INFO  Load metrics repository
+15:42:31.768 INFO  Load metrics repository (done) | time=47ms
+15:42:32.113 INFO  Reflections took 203 ms to scan 1 urls, producing 26 keys and 266 values
+15:42:33.271 INFO  Sensor HTML [web]
+15:42:33.932 INFO  Sensor HTML [web] (done) | time=660ms
+15:42:33.933 INFO  Sensor XML Sensor [xml]
+15:42:33.946 INFO  1 source file to be analyzed
+15:42:34.241 INFO  1/1 source file has been analyzed
+15:42:34.245 INFO  Sensor XML Sensor [xml] (done) | time=312ms
+15:42:34.246 INFO  Sensor IaC CloudFormation Sensor [iac]
+15:42:34.721 INFO  There are no files to be analyzed for the CloudFormation language
+15:42:34.722 INFO  Sensor IaC CloudFormation Sensor [iac] (done) | time=476ms
+15:42:34.723 INFO  Sensor IaC cfn-lint report Sensor [iac]
+15:42:34.723 INFO  Sensor IaC cfn-lint report Sensor [iac] (done) | time=1ms
+15:42:34.723 INFO  Sensor IaC hadolint report Sensor [iac]
+15:42:34.724 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+15:42:34.724 INFO  Sensor IaC Azure Resource Manager Sensor [iac]
+15:42:34.813 INFO  There are no files to be analyzed for the Azure Resource Manager language
+15:42:34.815 INFO  Sensor IaC Azure Resource Manager Sensor [iac] (done) | time=89ms
+15:42:34.815 INFO  Sensor Java Config Sensor [iac]
+15:42:34.832 INFO  There are no files to be analyzed for the Java language
+15:42:34.833 INFO  Sensor Java Config Sensor [iac] (done) | time=18ms
+15:42:34.833 INFO  Sensor IaC Docker Sensor [iac]
+15:42:34.853 INFO  There are no files to be analyzed for the Docker language
+15:42:34.854 INFO  Sensor IaC Docker Sensor [iac] (done) | time=21ms
+15:42:34.855 INFO  Sensor com.github.mc1arke.sonarqube.plugin.scanner.ScannerPullRequestPropertySensor
+15:42:34.855 INFO  Sensor com.github.mc1arke.sonarqube.plugin.scanner.ScannerPullRequestPropertySensor (done) | time=1ms
+15:42:34.859 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+15:42:35.509 INFO  Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+15:42:35.510 INFO  Deploy location /var/lib/jenkins/.sonar/js/node-runtime, tagetRuntime: /var/lib/jenkins/.sonar/js/node-runtime/node,  version: /var/lib/jenkins/.sonar/js/node-runtime/version.txt
+15:42:41.333 INFO  Using embedded Node.js runtime.
+15:42:41.335 INFO  Using Node.js executable: '/var/lib/jenkins/.sonar/js/node-runtime/node'.
+15:42:44.545 INFO  Memory configuration: OS (15199 MB), Node.js (2240 MB).
+15:42:44.714 INFO  WebSocket client connected on /ws
+15:42:44.722 INFO  Plugin version: [12.3.0.39932]
+15:42:51.557 INFO  Found 0 tsconfig.json file(s): []
+15:42:51.570 INFO  7 source files to be analyzed
+15:42:51.570 INFO  Analyzing 4 file(s) using default options [lib: lib.esnext.d.ts, lib.dom.d.ts]
+15:42:51.571 INFO  7/7 source files have been analyzed
+15:42:51.588 INFO  Hit the cache for 0 out of 8
+15:42:51.590 INFO  Miss the cache for 8 out of 8: ANALYSIS_MODE_INELIGIBLE [8/8]
+15:42:51.591 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=16735ms
+15:42:51.591 INFO  Sensor JavaScript/TypeScript Coverage [javascript]
+15:42:51.592 INFO  Analysing [/var/lib/jenkins/workspace/Nodejs-coverage/coverage/lcov.info]
+15:42:51.617 INFO  Sensor JavaScript/TypeScript Coverage [javascript] (done) | time=25ms
+15:42:51.617 INFO  Sensor TextAndSecretsSensor [text]
+15:42:51.647 INFO  Available processors: 12
+15:42:51.648 INFO  Using 12 threads for analysis.
+15:42:52.359 INFO  Start fetching files for the text and secrets analysis
+15:42:52.376 INFO  Using Git CLI to retrieve dirty files
+15:42:52.454 INFO  Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+15:42:52.524 INFO  Starting the text and secrets analysis
+15:42:52.528 INFO  439 source files to be analyzed for the text and secrets analysis
+15:42:53.221 INFO  439/439 source files have been analyzed for the text and secrets analysis
+15:42:53.252 INFO  Sensor TextAndSecretsSensor [text] (done) | time=1635ms
+15:42:53.261 INFO  ------------- Run sensors on project
+15:42:53.624 INFO  Sensor Zero Coverage Sensor
+15:42:53.655 INFO  Sensor Zero Coverage Sensor (done) | time=30ms
+15:42:53.656 INFO  ------------- Gather SCA dependencies on project
+15:42:53.670 INFO  Dependency analysis skipped
+15:42:53.680 INFO  SCM Publisher SCM provider for this project is: git
+15:42:53.683 INFO  SCM Publisher 11 source files to be analyzed
+15:42:54.063 INFO  SCM Publisher 3/11 source files have been analyzed (done) | time=380ms
+15:42:54.064 WARN  Missing blame information for the following files:
+15:42:54.065 WARN    * coverage/lcov-report/base.css
+15:42:54.065 WARN    * coverage/lcov-report/run.js.html
+15:42:54.066 WARN    * coverage/lcov-report/block-navigation.js
+15:42:54.066 WARN    * coverage/lcov-report/index.html
+15:42:54.067 WARN    * coverage/lcov-report/prettify.js
+15:42:54.067 WARN    * coverage/clover.xml
+15:42:54.068 WARN    * coverage/lcov-report/sorter.js
+15:42:54.068 WARN    * coverage/lcov-report/prettify.css
+15:42:54.069 WARN  This may lead to missing/broken features in SonarQube
+15:42:54.078 INFO  CPD Executor 1 file had no CPD blocks
+15:42:54.078 INFO  CPD Executor Calculating CPD for 6 files
+15:42:54.109 INFO  CPD Executor CPD calculation finished (done) | time=29ms
+15:42:54.130 INFO  SCM revision ID 'cc31b78bf6d3b84869e5ccc4962628eee6b97b97'
+15:42:54.288 INFO  Load New Code definition
+15:42:54.311 INFO  Load New Code definition (done) | time=25ms
+15:42:54.340 INFO  Analysis report generated in 208ms, dir size=374.1 kB
+15:42:54.405 INFO  Analysis report compressed in 64ms, zip size=76.0 kB
+15:42:54.570 INFO  Analysis report uploaded in 164ms
+15:42:54.576 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=Nodejsproject
+15:42:54.576 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+15:42:54.577 INFO  More about the report processing at http://localhost:9000/api/ce/task?id=be184580-c2e5-4fdc-b087-09e753662eaa
+15:42:54.876 INFO  Analysis total time: 29.787 s
+15:42:54.879 INFO  SonarScanner Engine completed successfully
+15:42:55.253 INFO  EXECUTION SUCCESS
+15:42:55.255 INFO  Total time: 36.701s
+[8mha:////4ClOZ23jFTX1yC2SQ3RJF6h9ZWQuy1k1MULMWRkn+b6uAAAApR+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSICQkRJXWcsMLTGyME+vO2A5JxYv4Gn8gEImKLVY728zzBcsU4cjRYmuoc5Qah8H3dlo4cOwungds+YwNU2JvUJpBsjb1jJKzgTlFCQsBK0ON5+TIZliLVt1V5RXZ6pTj9B0ElE7f4AGFmMxZxfyFMcLm2uvE9PP8FcAYQoZyu//U7g3wonovvgAAAA==[0m[Pipeline] }
+[8mha:////4BAIlHNeAGevOfKkvWKscGb15E2qYxDweeLA1CLkdP0MAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPOJSQIMQVVrLDS8wsTFOrDtjOyQVL+Jr/IFAJCq2WO1sM88XLFOEI0eLraHOUWocBt/baeHAsbt4HrDlMzZMib1BaQbJ2tQzSs4G5hQlLASsDDWekyObYS1adVeVV2SrU47TdxBQOn2DBxRiMmcV8xfGCJtrrxPTz/NXAGMIGcrt/lO7N8NBIZO+AAAA[0m[Pipeline] // script
+[8mha:////4OpFeXxEEeFw25+H9GI3LWzD+bD/iHijfgiQUT+PzJPSAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPMJBCh2iSmul4QUmPowT687YDknFi/gaf8AiEhVbrHa2mdcb1jHAiYMRPdJgKXZWeDeavMTEYbg6nkTPF9ExRXYoWpxa1tgs2HJCWFKUsJKwQeocR0smwVb26qEqp8hU5xTyd5RQWn2HJxQym5MK6QtzgN1t1JHp5/krgNn7BOVhn6uuPya77e++AAAA[0m[Pipeline] }
+[8mha:////4BwRZ2KUi7DJSeNXCWcFEDcqDqWeUM6+l1OvlO6liaQ0AAAApR+LCAAAAAAAAP9tjTsOwjAQRDdBFLSUHGIjPh1KRWu54QQmMcaJtRtsB6fiRFyNO2ARiYopRvOmea83LIOHmr3BTlNvKTQWBzeavDCx76+OE3Z8wYYpsNModZLc6tOMkqOGOUUJCwErTY3jYMlEWItOPVTlFJnqHH3+jgJK297hCYXI5qh8/MLkYXMb28D08/wVwDQMEcrDNtd+9wEVWLZTvgAAAA==[0m[Pipeline] // nodejs
+[8mha:////4JD4Hp3G+Lb8lqePbXSxN/YzrkCuNgQU/ucwvVUdBCN7AAAApR+LCAAAAAAAAP9tjTsOwjAQRDdBFLSUHGIjPh1KRWu54QQmMcaJtRtsB6fiRFyNO2ARiYopRvOmea83LIOHmr3BTlNvKTQWBzeavDCx76+OE3Z8wYYpsNModZLc6tOMkqOGOUUJCwErTY3jYMlEWItOPVTlFJnqHH3+jgJK297hCYXI5qh8/MLkYXMb28D08/wVwDQMEcrDLtd++wEBeytMvgAAAA==[0m[Pipeline] }
+[8mha:////4FM0lqh97Dsi7TMVy6y0W1p/Ig0gVz2Md3XRkKma+U2DAAAApB+LCAAAAAAAAP9tjTEOwjAQBC9BFLSUPMJBCh2iSmul4QUmPowT687YDknFi/gaf8AiEhVbrHa2mdcb1jHAiYMRPdJgKXZWeDeavMTEYbg6nkTPF9ExRXYoWpxa1tgs2HJCWFKUsJKwQeocR0smwVb26qEqp8hU5xTyd5RQWn2HJxQym5MK6QtzgN1t1JHp5/krgNn7BOWhzlXvPzKYcPC+AAAA[0m[Pipeline] // stage
+[8mha:////4EvouVHgUvsCgXV1y6buNJo6U+6fqgDstoTF9qYG7a/9AAAAox+LCAAAAAAAAP9tjTESgjAQRT84FraWHiI0jI1jZZuh8QQRYgxkdjFZhMoTeTXvICMzVv7qv9e81xvrFHHk6FRrqfOUaq/6MLj5qZFjdw08qpYvqmZKHKyq7FhxY08LViwWy7IcK42NpTpw8uQEW92ahymCIVecJc7uoJH75o4nMj2XxUT5whSxuw1NYvp1/gYw9b0gL0tBtv8A2n0Gmb0AAAA=[0m[Pipeline] }
+[8mha:////4MPs4wLcgcX+cQEJVAbd+Hf222VfnMcAf0vS0a7HmEbnAAAAoh+LCAAAAAAAAP9tjTESgjAQRT84FraWHiI0UjlWthkaTxAhxkBmF5NFqDyRV/MOMjJj5a/+e817vbFOEUeOTrWWOk+p9qoPg5ufGjl218CjavmiaqbEwarKjhU39rRgxWKxLMux0thYqgMnT06w1a15mCIYcsVZ4uwOGrlv7ngi03NZTJQvTBG729Akpl/nbwBT3wvyfSnIyg/QBW89vQAAAA==[0m[Pipeline] // withCredentials
+[8mha:////4OLs9xu3lqxGuiV+eguft48jhXSzNcZ76yFTe95Ucx8jAAAAox+LCAAAAAAAAP9tjTESgjAQRT84FraWHiI0jI1jZZuh8QQRYgxkdjFZhMoTeTXvICMzVv7qv9e81xvrFHHk6FRrqfOUaq/6MLj5qZFjdw08qpYvqmZKHKyq7FhxY08LViwWy7IcK42NpTpw8uQEW92ahymCIVecJc7uoJH75o4nMj2XxUT5whSxuw1NYvp1/gYw9b0gL/eCrPwAlk/IDb0AAAA=[0m[Pipeline] }
+[8mha:////4EH/6cA+tdbvnudOK1h/pry/VHVwj8eZBrMbgIhbRyYwAAAApB+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMIpQKJAVLRWGl5gEmOcWHfBvpBUvIiv8QciIlGx1c4083pjmSKOHJ1qLLWeUuVVF3o3PTVwbK+BB9XwRVVMiYNVpR1Kru1pxpLFYl6WY6GxslQFTp6cYK0b8zBFMOSKs8TJHTRyX9/xRKanspgoXxgjNre+Tky/zt8Axq4T5Lu9INt+AIXzzK69AAAA[0m[Pipeline] // node
+[8mha:////4GmC9RzQgXX1J9QffFMTRNhER1Ww38Iokkc2Zukk6XZCAAAApB+LCAAAAAAAAP9tjTEOwjAQBDdBFLSUPMKREAUSoqK10vACkxjjxLoL9oWk4kV8jT8QEYmKrXammdcbyxRx5OhUY6n1lCqvutC76amBY3sNPKiGL6piShysKu1Qcm1PM5YsFvOyHAuNlaUqcPLkBGvdmIcpgiFXnCVO7qCR+/qOJzI9lcVE+cIYsbn1dWL6df4GMHadIN/tBdn2A8JUm1u9AAAA[0m[Pipeline] End of Pipeline
+Finished: SUCCESS

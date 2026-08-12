@@ -1,0 +1,35 @@
+Started by user [8mha:////4HjDEz0h2hPh4z6dmQ1OD3q02XK/LKx1mMXDr4Fl8HIuAAAAlx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZu/dLi1CL9xJTczDwAS4B5WsAAAAA=[0mBhagyashree Kote
+Running as SYSTEM
+Building in workspace /var/lib/jenkins/workspace/Jenkins-Freestyle-job
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+ > /usr/bin/git rev-parse --resolve-git-dir /var/lib/jenkins/workspace/Jenkins-Freestyle-job/.git # timeout=10
+Fetching changes from the remote Git repository
+ > /usr/bin/git config remote.origin.url https://github.com/ranikote/Boardgame.git # timeout=10
+Fetching upstream changes from https://github.com/ranikote/Boardgame.git
+ > /usr/bin/git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > /usr/bin/git fetch --tags --force --progress -- https://github.com/ranikote/Boardgame.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > /usr/bin/git rev-parse origin/main^{commit} # timeout=10
+Checking out Revision 51814d76552501871a82cdd792129994a8f5a905 (origin/main)
+ > /usr/bin/git config core.sparsecheckout # timeout=10
+ > /usr/bin/git checkout -f 51814d76552501871a82cdd792129994a8f5a905 # timeout=10
+Commit message: "Update Jenkinsfile-bhagya"
+ > /usr/bin/git rev-list --no-walk 51814d76552501871a82cdd792129994a8f5a905 # timeout=10
+[Jenkins-Freestyle-job] $ /bin/sh -xe /tmp/jenkins13388725511394048517.sh
++ ls
+Dockerfile
+File3
+Jenkinsfile-bhagya
+README.md
+deployment-service.yaml
+mvnw
+mvnw.cmd
+pom.xml
+sonar-project.properties
+src
+test.txt
++ pwd
+/var/lib/jenkins/workspace/Jenkins-Freestyle-job
+Finished: SUCCESS
